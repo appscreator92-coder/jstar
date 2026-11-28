@@ -1,37 +1,37 @@
 {
     "source_url": "https://raw.githubusercontent.com/sixpg/zeyo/refs/heads/main/jtv.m3u",
-    "total_channels": 1276,
-    "successful_channels": 1276,
+    "total_channels": 1281,
+    "successful_channels": 1281,
     "failed_channels": 0,
-    "timestamp": "2026-11-28 20:21:48",
+    "timestamp": "2026-11-29 03:49:31",
     "successful_results": [
         {
             "channel_id": "1132",
             "channel_name": "Star Plus HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=9a71f4dc50c1f9d4419fb9f13b6a1e92d7f5df66d7ea92ac7ea71a130ce0be82"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=9c020c69767bb91f545832843ef2376366a48bd05a7d76b84be96c4d4ef1a425"
         },
         {
             "channel_id": "1116",
             "channel_name": "Star Plus",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=9705e8b6c730b1464b1d279000c9b5276dc217c1d7a9435fc698a953f9165a2a"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=34727bdf309f75dc6a000f1a9d2c8bfbc04a82b0770bf7e6aca5a496edda4d4f"
         },
         {
             "channel_id": "931",
             "channel_name": "Star Bharat HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=70fd4c3d93499e869e1b1790b49deeae9ba6304dba39d1f868a20ab12d33fcfd"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=5120d542393e710158eaf47936c9c6fb0e59728b65463e12862f699a028152fc"
         },
         {
             "channel_id": "1127",
             "channel_name": "Star Bharat",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=e20e1741b424244e904ac17588fd17271a530f8248dbd752a29b586004c7cd35"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=aead6186a402416284bc8c3181483164cd0a4f8def040ff76d46f06f6b4dd486"
         },
         {
             "channel_id": "144",
@@ -66,42 +66,42 @@
             "channel_name": "Zee Talkies",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=bc215720af9b0547bbe9a45040226de8e4b829039e54a05ff97097f920bc3228"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=3aa4704ca4e317380713e301f21451faea54c989134f0ca3f15b8aae57b40af9"
         },
         {
             "channel_id": "1358",
             "channel_name": "Zee Talkies HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824318~exp=1795845918~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=2fc06fc791e0a728b14c03e4a0d343a60e013e5def891b16e038a2088e2a0232"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868720~exp=1795890320~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=45ec01630ad3737a31e7ee73840b134b7d7913eace3672d63b8d90e6f044e787"
         },
         {
             "channel_id": "156",
             "channel_name": "Star Gold HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=ea82c6d2343141fb90fd3e4eed1df859928d3beb2dfb9d75a2b7522006f9dd75"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=668489cfab32ac651f301ab6c4345cfb27e502537249c98f817bedd57dd8246c"
         },
         {
             "channel_id": "1125",
             "channel_name": "Star Gold",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=bcf080a6d1eb93341f3530d7f9cb3628b05aefb0f11328e52c40fa279c4a734e"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=3371a2203c51ef5d72475f5a71369b5de40d6d1a57708c835f76729f06f93e2d"
         },
         {
             "channel_id": "3096",
             "channel_name": "Star Gold 2 HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=4422d50c3c33a192e69382b61eec0d89979c0cb58cc8f45448f05f6c3d893c68"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=f62c728abcfd57ba85d3b7bf3450a4612fe4aa318184d72c07d6689eb37c442a"
         },
         {
             "channel_id": "1154",
             "channel_name": "Star Gold 2",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=d0363a2826cee5ea89c26adf1f7d2d25abef6ad25fc85489238c09fa3b4a0773"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=c6d1b063479ac1f516798ad403fcdad46e57db0eb4276e01d60d855ba220355e"
         },
         {
             "channel_id": "164",
@@ -115,14 +115,14 @@
             "channel_name": "Zee Cinema HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=2f70179e10ccae500f9238a7504b6ebb149ecf203b53020ef717762ac842b2dc"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=8696f609e151ef1095bb80ee775b851efadb661379e4c8904b249ed806ddd107"
         },
         {
             "channel_id": "484",
             "channel_name": "Zee Cinema",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=881a3f67148afa1de7f672d770d867516653ebc0ab95a375c67a331f0c2c9c4b"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=d311df09a9dccc8c44ffc6f895df6c394334949a75c5f03f86f596cdeade48aa"
         },
         {
             "channel_id": "166",
@@ -136,14 +136,14 @@
             "channel_name": "Zee TV HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTVHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=39c0bc6a9ee5ff56bebf3943c351ab1b86d99b12f9551f76037a8514af3454d1"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTVHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=82a554585d50c9591760d0ca4840691ba4167acc0d8e17f103ed53e6abe8448d"
         },
         {
             "channel_id": "1351",
             "channel_name": "Zee TV",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTV_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=136b54516fda812c3f90b6fa7ce5f609eb897cc4ad4e403d2e7e6ea4ab80fa1b"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTV_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=8fac9f9c4596ecc385159427e32f8f7cd109f28c0082a9bdf7ac31124ca2a0ce"
         },
         {
             "channel_id": "173",
@@ -192,14 +192,14 @@
             "channel_name": "& Pictures HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=3d2f25a1627cc2361b5e1022b277a60584b27f8a9a78b928be0e31fb0c189ac6"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=23f2c0e634c3ddc6ca57ad1293b2e136a5fa50b5ce26a31d3a1598ad2f8e8123"
         },
         {
             "channel_id": "185",
             "channel_name": "& Pictures",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=78ab8b3295d41a3063f0a6145ff4c2356da121f935efc53697d999a55568f3e8"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=146302900e55c5c1e82b94a315bef8547f8c0b42339aacb10b1e1e2b886daed4"
         },
         {
             "channel_id": "190",
@@ -367,35 +367,35 @@
             "channel_name": "Star Jalsha",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=b2db886b874c6c904a9dde5eb92dcd7040905952dcee76dfa1429264e1c4dd51"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=e53ac5f0c2ace610d794376873400a83359ad6ecd86dcb0aa6da34336b04a9af"
         },
         {
             "channel_id": "336",
             "channel_name": "Star Pravah HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=913f8657fd320406773ce3850baf4f0522b5b7966f69cb8bcc22d966027401ff"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=f418b26119067c8c277fc91735a607e859238b6c4015a120cd12c407f3153a41"
         },
         {
             "channel_id": "1121",
             "channel_name": "Star Pravah",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=562419d5f3fbd13362e7e2d53084c7d446465c375ac2e41023297823b3726fa2"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=9f7d7615819670266eb58bfd6c8f8e59e31bfe3d6ba5f63ade22181d7241cda3"
         },
         {
             "channel_id": "3099",
             "channel_name": "Star Pravah Picture",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=ceca6175451f02f3b97230986a22ba10d9b008cb00167d127e50a55fcd309db8"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=c01472efb27452fa73e36f9941cbc85e8ffd662f18e605b62ae3649697bee900"
         },
         {
             "channel_id": "3100",
             "channel_name": "Star Pravah Picture HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=9f13758cd713007adc7f2dc6e6d9e4ef9860846d36bef1adcb77e60839771d98"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=3922aafde8b8f73213fa1bc86dd05c50f64fd0fdd360837ebcade50d06fd1e8e"
         },
         {
             "channel_id": "368",
@@ -409,7 +409,7 @@
             "channel_name": "Star Vijay",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=8ed95a26d0b71b96b2b21103bc8bcb6d27ab8fb87e073d76994858225f8f7bf7"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=a321115410b4d9462b27bfadf79e44b12bbdfd34cda7b1eaeec50fd21fa7cfea"
         },
         {
             "channel_id": "370",
@@ -423,7 +423,7 @@
             "channel_name": "Star Suvarna",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=02f95faab325da54d7f0ef5c027aa5346b5c927ec5c7a54f694b65d2879b1d79"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=7133108fbb5515fd828edc3e7a46576f882fadfc67c64771daa2deb05f13cd3a"
         },
         {
             "channel_id": "383",
@@ -528,21 +528,21 @@
             "channel_name": "Zee Cinemalu",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=eb3d065189e9a7156d1e6353ed466676c38cfa40886680a343a92b0a5b8db7eb"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=bb6c91c11313ff0bbbc2701f5796af6416ea0203c0b77cc6c489fe120e823975"
         },
         {
             "channel_id": "414",
             "channel_name": "Zee Yuva",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeYuva_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=1306107e43a1984fe2cb58683a9adddc24e300a31be41e3c1233b0bc675982c3"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeYuva_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=6cc6912f1ea28265c5aa7337adb712053ad931d2e7d17d17f8f775fdfc1d3f1e"
         },
         {
             "channel_id": "415",
             "channel_name": "Zee Anmol Cinema",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=950b9e92ff1b3987e0a7e8dc71a4c71620190a487e7111aa4a8bdb728bf3a6e3"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=e380742d844555e01ee798b7598e7a52b6b9cc020ed84de5c2ed51b10d273bce"
         },
         {
             "channel_id": "417",
@@ -612,28 +612,28 @@
             "channel_name": "Asianet",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=99e6b0ae054f5d5aeb87e0d0ce630ef46d65ffc1e8b68f4ba5c0cfc1b0151319"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=d56156f435e9e64e1526c2913ad6dc2272fc24a64c764e7d494968f15a6f93a6"
         },
         {
             "channel_id": "445",
             "channel_name": "Zee Marathi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathi_BTS/WDVLive/index.mpd?__hdnea__=st=1795824318~exp=1795845918~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=0fe8a171998eeba50964df8981070b042521cb164a7756514da0298741e4f8aa"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathi_BTS/WDVLive/index.mpd?__hdnea__=st=1795868720~exp=1795890320~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=ffabe240a6a5a6c825ae879a072b05d1ce0c6173fd94b8594bf4f420d4976a26"
         },
         {
             "channel_id": "1360",
             "channel_name": "Zee Marathi HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=cbcba96da246841ef8633bc18c0ce014990fe68594a29174d45ff7465a764e0b"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=377f9ac8841c9496db3f3c5f4a70f7d127f4d76b6e3854041b12de31bce427a3"
         },
         {
             "channel_id": "1326",
             "channel_name": "Colors Marathi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824319~exp=1795845919~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=38f1094f6532cfdac3c27dd5a6396398cd107a855f145106de79b493506fbe46"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868721~exp=1795890321~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=ec94062ead5920e7886fdf1b2a3f8cc4b9b5511eedea33b1f55008bc251a02e0"
         },
         {
             "channel_id": "755",
@@ -682,7 +682,7 @@
             "channel_name": "Asianet Movies",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=ea83e4e7e866e7506a8c26602ae98bc491448df4e2b0730382944da76a342ffb"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=5a242839e397d500c143e1a757345594385483404325672903160a7eb9b237f9"
         },
         {
             "channel_id": "463",
@@ -738,14 +738,14 @@
             "channel_name": "& TV HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndTVHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824320~exp=1795845920~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=a98d3f0776d9bafb2274770ac9fcbc99d8afe5ac1bb1f1000f9cf0ddcaea8693"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndTVHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868723~exp=1795890323~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=a6c7415099325e9849c25f6afcf53c188d488fa4b3123dda5b3ac29209e6eac6"
         },
         {
             "channel_id": "473",
             "channel_name": "Anmol TV",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=ec61036a16a8da2ff972bbd1c70c094d80979011cabde7e302fbea4d673c2a30"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=51fd98392e4eb590797359102fc279e8ddc9bb9ef021ada89457299ed3886926"
         },
         {
             "channel_id": "474",
@@ -801,14 +801,14 @@
             "channel_name": "Zee Bollywood",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=8568cdd9ffdbf18828b994de85705ed053074da524ee9b830f4fe4fa48274fb5"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=6b98512d308838950884063f25439cc55ebd04175e3d5c75884291cf7ed1e5a0"
         },
         {
             "channel_id": "488",
             "channel_name": "Zee Action",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=891d7cba1c5e2f9a3a4f9a0d967d1e8d3b22bd3d486789694d8ebb7a6725fe98"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=f257d7cc8920d0a84bf5a0569ac342c3d1c86687aead413f0f556f7de3264c04"
         },
         {
             "channel_id": "489",
@@ -1291,7 +1291,7 @@
             "channel_name": "Zing",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZing_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=62db4b6f11f14fc1d9c48331b2a04ed624d03a697f5bd2e8c69f597c64e3c036"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZing_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=2dff8deeb458d2c8fb6e9cbfec6a834ed0839d1960bafb95be74683e51f0d0b3"
         },
         {
             "channel_id": "587",
@@ -1501,14 +1501,14 @@
             "channel_name": "Zee Bangla HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBanglaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824319~exp=1795845919~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=72219a405501075dfb082ee7a65c8e98986746649fd0b8e60a68d04a01ea5fa6"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBanglaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868721~exp=1795890321~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=92ebf6633335ce8c5039563e09fe85b53adcd7859789842397ce7377776c3d29"
         },
         {
             "channel_id": "625",
             "channel_name": "Zee Bangla",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBangla_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=d34a3973b6d0fcc96ccbdd6ad68c68af0fcefe6b8ed56704915760649bbb97db"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBangla_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=83c54114caffaea70371a4c13c9ecba5639cceb904c6f64450168bbd804072f1"
         },
         {
             "channel_id": "626",
@@ -1529,7 +1529,7 @@
             "channel_name": "Zee Tamil",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=80718e20bd78436505d0d42d081df0e30ee2e4c7fc0b97cb90ae7ebdc7a14700"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=54d6ae5ffe093833b76f56df230dccdd813df8ec414eef4dae48ae4ff6935e34"
         },
         {
             "channel_id": "631",
@@ -1578,7 +1578,7 @@
             "channel_name": "Zee Telugu",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=b73d752d06d6e2e1f5f483972bb2dc12514a5fca478fbb0e08b93efc1d04f0c2"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=23a1026bb1dd5bcd3bfdbadd65acbd17791c68a3343b3659bf23e87b0ab4d1ca"
         },
         {
             "channel_id": "639",
@@ -1844,14 +1844,14 @@
             "channel_name": "Zee Kannada HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824318~exp=1795845918~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=fcf0b7bf81e6855cef2c489716cf20162a94a3e26d94f9649ab2c2b60ca32102"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868720~exp=1795890320~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=62a79caab3ec8d5d362d2700064bb940faab442ec242d30193a07114b243a3e4"
         },
         {
             "channel_id": "689",
             "channel_name": "Zee Kannada",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=6783c308f98154a6f364ccd26a9178c38511a48a7ab22507bc24a602fc74d4a0"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=e027b00107c588e176d00c68cd33171810650e9fcea666065c8aed110c50f3bd"
         },
         {
             "channel_id": "690",
@@ -2040,7 +2040,7 @@
             "channel_name": "Zee Sarthak",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeSarthak_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=fc2844a2c83b9ba65178efbf5babc7cdc6b906af767f206b54aeee03abce0f97"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeSarthak_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=f751560f75944f45240aa64c093491a039a5e439c67dc04e78da15e8f7f490bc"
         },
         {
             "channel_id": "723",
@@ -2215,7 +2215,7 @@
             "channel_name": "Star Maa Movies HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=633d0ccdad4bf7140fe4bf159835c6c2a3807919da2ce1fd7cd6f355ff33c99d"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=77f249ced2070135d174e5ae2135f58d0189c9fe830cfb7e665fa9eed24c7658"
         },
         {
             "channel_id": "762",
@@ -3454,21 +3454,21 @@
             "channel_name": "Star Maa",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=1c12f3cb7c5655dacf8405525803534bc706d19e2f00a595d5e35bed4232f781"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=97db39700697e6f37df9a288acb3fdb7a3ff3ec5c2d21e70059cd4694cf03a24"
         },
         {
             "channel_id": "1119",
             "channel_name": "Star Gold Select",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=e6971933a46184c1fa5499c7d7a7a1b39923892fd66eb713c73a428abff37a83"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=87e4510182af61027b09012c737eb8c62ffbaabbc66ca8294c834ac0424ec0d8"
         },
         {
             "channel_id": "1113",
             "channel_name": "Star Gold Select HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=4f993e9a825057e3b32913a23244a11dd000cb080ae5e5a3c7d48a217370a371"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=97af12558eaf30ae0f5676cda7cc40011d261106352771558ac71dce9e7f7ec6"
         },
         {
             "channel_id": "3543",
@@ -3489,14 +3489,14 @@
             "channel_name": "Star Movies",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=bf81c68f1b82ec81f143fe1b677b939ce4c88a86ad76d70b5281b3c37dce8e88"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=acaf2f829d36dd808d38de13c61ae444f3972abf1dbcfb5a94a358bbc87f1ea7"
         },
         {
             "channel_id": "1129",
             "channel_name": "Star Maa Music",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=aaa2f62c671dec5025ef8789a6451e0d95dc22c4b4b7a250f5828690eaf7d3bd"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=d0a92c08be2c35d36bddb3b774f49a9ae08db920c994c05daf49e2d9756ecb85"
         },
         {
             "channel_id": "001",
@@ -3524,7 +3524,7 @@
             "channel_name": "Star Maa Gold",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=cbb955b110c7ab0d1b177f7629acfbf968468f0cd7770695d8d8faf441b287d8"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=86dce9f8db5c19a44a89353c948cec09d543cf1c1adb6743987571c9e1637cf5"
         },
         {
             "channel_id": "1139",
@@ -4014,14 +4014,14 @@
             "channel_name": "Zee Telugu HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTeluguHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824319~exp=1795845919~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=64c9a81a36aa31a2643fcb3892f57ff2229ee354805410c9de7a497b1c3c436c"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTeluguHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868721~exp=1795890321~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=6e73e6b42baf43d0fae7be6bce5cd03b7586146917d07a093d96fef8fcb7603f"
         },
         {
             "channel_id": "1356",
             "channel_name": "Zee Tamil HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamilHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824318~exp=1795845918~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=a179b3a366332d8bcb452cab0bef3bd9adcc42d326876ce259679c5c72dd6a40"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamilHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868720~exp=1795890320~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=3a27be5f020c609d9d342f08357f6afacea44027f15172436f85988f11d45be9"
         },
         {
             "channel_id": "1359",
@@ -4035,7 +4035,7 @@
             "channel_name": "Zee Cinemalu HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824318~exp=1795845918~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=bbb9a07ace6f33000eb76c9fa3fa0c71289edd9ca83a4d133cb555e29a6ea90c"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868720~exp=1795890320~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=810049dcbee0e56857a334a4c8420ea203e82dbfc0e9429d22cf9b01b4105edd"
         },
         {
             "channel_id": "1369",
@@ -4651,7 +4651,7 @@
             "channel_name": "Zee Keralam HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKeralamHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824319~exp=1795845919~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=50f8e7df0c4d74a0c4ae1224b5148fbcb1d93abe6393d0640fe5be47c9ca7499"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKeralamHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868721~exp=1795890321~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=4474513ac736604557fd8dd93c735ab9c643453f42e6f49af7e2b1d6980ddcf4"
         },
         {
             "channel_id": "1643",
@@ -4714,7 +4714,7 @@
             "channel_name": "& Xplor HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=3f36c4a75aedd4e53e6c1485ec94f048b32c23b79669d34910563ef4aa3129d9"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=f6eb3c6aa0ba52bc07c466b178a8bea0cd5a742ceb3a6f2dd21b1428d0880257"
         },
         {
             "channel_id": "1669",
@@ -4735,7 +4735,7 @@
             "channel_name": "Zee Classic",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=19274a6c32fde5be7b99d4e4bcad10c9ef320016b10632d1b6b2d714958da8ba"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=2aee00d2d663844989025c4be8110ac2c1d5c16cec8296cb92288e26f373fbcf"
         },
         {
             "channel_id": "8001",
@@ -4868,14 +4868,14 @@
             "channel_name": "Zee Biskope",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=13edb96b2652a39e83d0d73af8c1603a024fea88034565453e4015cce5b812fa"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=db233b5668c53c6e7ef049a951cdfda431a087c2f34a201633f3c7e586c02820"
         },
         {
             "channel_id": "1746",
             "channel_name": "Zee Power HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=7a3715535ff5a983a85d8ac7c264ebfe88f1d0440d9085ca8e101371f3f78a27"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=7dcfe3325bec78431a0f5bc16499e55ed255a3b7b81463a115d40c9c2235f673"
         },
         {
             "channel_id": "1747",
@@ -4889,7 +4889,7 @@
             "channel_name": "Zee Punjabi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd?__hdnea__=st=1795824314~exp=1795845914~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=d8f47006bddc55ff27336f169d0387b339f01ec82b37cc6704344f7db7a6cecb"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd?__hdnea__=st=1795868715~exp=1795890315~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=c27c8708578aeb0e3b53012685e1a1519b22ca58dbe1548cce8fe723a6feeddc"
         },
         {
             "channel_id": "1754",
@@ -5277,6 +5277,27 @@
             "final_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd"
         },
         {
+            "channel_id": "",
+            "channel_name": "Sky Sports F1",
+            "status": "success",
+            "http_code": 200,
+            "final_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l1pw9fzori/out/v1/68469cf8a4ba49608a0e0fab18d45aee/cenc.mpd"
+        },
+        {
+            "channel_id": "",
+            "channel_name": "TSN",
+            "status": "success",
+            "http_code": 200,
+            "final_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd"
+        },
+        {
+            "channel_id": "",
+            "channel_name": "Fancode HD",
+            "status": "success",
+            "http_code": 200,
+            "final_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd"
+        },
+        {
             "channel_id": "tnt-sports-1",
             "channel_name": "TNT Sports 1",
             "status": "success",
@@ -5309,168 +5330,168 @@
             "channel_name": "Star Sports Select 1 HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=c3e956874ec6c8315e5fd6952059088d086ee27539cd041ca55cddcaac8bc78f"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=33a183b46381b16ffa460bf0b0f8f2e080b376f8cb5b00567a03306049d8b6cc"
         },
         {
             "channel_id": "1123",
             "channel_name": "Star Sports Select 1",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=486931f707100022cd82ab43881d534b06f323eacd1d46980fb0e05df5285259"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=e31cc355b0a65bf3b87b95235d38816ca3e34078661fb354d85cbe31cf196e95"
         },
         {
             "channel_id": "461",
             "channel_name": "Star Sports Select 2 HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=b3fe40b61d72a08c4f0057e99be73a1c06b7d9b3995f9a0dc062e06847d8959e"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=f5a95efe6a63f90a96ce81792f59873c1f135b213a9127d5c234ee825b8929c0"
         },
         {
             "channel_id": "1114",
             "channel_name": "Star Sports Select 2",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=0057b383746b52cfca31ca0e7aaf73992c5cb8d7e9975118318c523a1a03e3ad"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=605c7297dc4722ae162cd21ee187e192f06b8a689bf95ed596a9d034e4f0402d"
         },
         {
             "channel_id": "1106",
             "channel_name": "Star Sports 1 HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6b8e9bcca5a4ee4e75d848ae9014dcb20812ce7a664ae1987331d38d4a3c9882"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=09fa63f1d5b97abd3845a3b6b3231226ec397abbb99f82d919010ca697c1f3b9"
         },
         {
             "channel_id": "1142",
             "channel_name": "Star Sports 1",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=fff8825a949dfc33547976b31893cd038f36fb22d0f4a8f85bf113ef9d330dbd"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=c3df5ad462e3652b720feb8972cddbf94ee40ff4a5b3f8bcb2a072a4852a8b0d"
         },
         {
             "channel_id": "1108",
             "channel_name": "Star Sports 1 HD Hindi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=b4f50461e2271d9782aeb5688c9767254fb3597b9397203e17cf794eae365c37"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=25848f0012649d85db7a6b130748719f8e989e02b7891faf486a72ac2c628ab8"
         },
         {
             "channel_id": "362",
             "channel_name": "Star Sports 1 Hindi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=7baf458cfed4df4f4a117b4e643ab23dc3d4fbaf4a3ccc067a86a7ec1b8980c8"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=8adf740f31eed6c5233c67bed60c30ef7d44b6d6966c7ccb229ce4f79d4a1799"
         },
         {
             "channel_id": "1109",
             "channel_name": "Star Sports 2 HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=105ab283ab1ec4ffc5c47d615ff34b90cd0df29e3e589b30cddeae2303899be7"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=82f601156f6c2fd4a4ad6de17fe224aa6fdda66d4c8a28c9419d408c1eb9393c"
         },
         {
             "channel_id": "1141",
             "channel_name": "Star Sports 2",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=b3b847eab5d5829c663c3532efb66788453344bb835f0f5b55d5ca039a040904"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=4d15734c7dc7bc50ac7289c411709ff804826c9781230201885d707fe3a8e3e0"
         },
         {
             "channel_id": "1984",
             "channel_name": "Star Sports 2 Hindi HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1795824315~exp=1795845915~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=e7a5116835179c54d90eb10f8376f2056607d157e4745964392d81844adec214"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1795868716~exp=1795890316~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=e9af153ee6bae3199c2bdcbda5b18ffab3bc4f166224e0ea5710c87b3f96e9bf"
         },
         {
             "channel_id": "1985",
             "channel_name": "Star Sports 2 Hindi",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=45ef5b5b116dc87fc33a65ccd4c4d6a02829e77cb6debcf30f270e785edfa1b2"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=38b7b9860b1811dba6d3c0fc1dd2dbb845c0cf93b702dad629cfe64684ce4876"
         },
         {
             "channel_id": "1389",
             "channel_name": "Star Sports 3",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=f6e25340b7a0b8ea1c67fdc84c117d1c49dd8fd7472e0df5a85d49cefc9ea60d"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=d263223a2f617d65aa3aac3d0bb2bd9985184d30242557db4968a958fdf2855f"
         },
         {
             "channel_id": "3277",
             "channel_name": "Star Sports 1 Tamil HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=52c9867816034778803e99a56d17100393a6a9c4f67550fa54828ac4382b7782"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=584df1304664cadc016adda39580a114cb88c16ab52f8bd623b48c8a8ee42d0c"
         },
         {
             "channel_id": "1124",
             "channel_name": "Star Sports 1 Tamil",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=08a9df087dd153dd3a337fc6719e38ef39e79932b3f417265dd34f1089f96949"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=31dabcce68cca96f4c182b99a76fdf19af50082d178c7d99f1cf015d4c05d133"
         },
         {
             "channel_id": "3278",
             "channel_name": "Star Sports 1 Telugu HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=e7534af8030cd5283fb64485f57b6640e674fb83a1431952fc9d5112096bd8d8"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=6250dbb77ab03ccbed26c22ca7ac0fe73b36d4fdd8c9d4c61bf0cad03edd6552"
         },
         {
             "channel_id": "1651",
             "channel_name": "Star Sports 1 Telugu",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=f1d3f744daca6f41e1a41fa71c44393dc3c41ff07cc7ac5fc55f6ef006509eaa"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=61b7adf6f365a9a6a3794e5a0ad1fb0b68d72b2e970da8c3c3d774fb4ca381ff"
         },
         {
             "channel_id": "1650",
             "channel_name": "Star Sports 1 Kannada",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=44297bb79d79691d75e268310b943439b95b3f95d88455d55adeefe02b4fe943"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=4e4a371e54a5c2b4b2c4c11cb80ed4c5dee3e774f9005a4c2006c0bc011744eb"
         },
         {
             "channel_id": "1122",
             "channel_name": "Star Sports 2 Kannada",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=4e1f3f6037fe5bfc58f7e6cd6b0ac75ee1e5073d53ffce24c36a460d2994933e"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=7d401b5565d6f6c1c011486e6eb48dab6f8fb7e62d87885df5cff18842953ce2"
         },
         {
             "channel_id": "3273",
             "channel_name": "Star Sports 2 Tamil HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=1cfeef66ea9a0031c8ba06e72b2136f8755d8d630ba363295c274b1541e41641"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=bf5396e434a0fbde516f98f58297c7c75ae434af188dabf13b438dfbccb7c4c1"
         },
         {
             "channel_id": "2853",
             "channel_name": "Star Sports 2 Tamil",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=f1d4444aa5a47464df406e5a45fb16c61165d671e5c5e248e9b7ffec1de25437"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=5c1dcae3d51f87aae87adeaf84ccb8fa37c5ccd03e6d9f8208303cb1a3f8fb97"
         },
         {
             "channel_id": "3274",
             "channel_name": "Star Sports 2 Telugu HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=e72339151cf5c22abdf6008be9f503b1a2c05dc0c976c5a52a8c0173b73f5e30"
+            "final_url": "https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=8c5375b864c6e55f5fa85adea85d74290bb778fe8a0ddf88fe3b0b50a91ebfea"
         },
         {
             "channel_id": "2852",
             "channel_name": "Star Sports 2 Telugu",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=f0e1eaaabc47e361f5f81256f900930bd8665393c008c13c8f4c80e5832ec054"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=cb7434d50c8b267f04636671d406c08a158f9734a796c6d99f41b33b798ef02d"
         },
         {
             "channel_id": "1998",
             "channel_name": "Star Sports Khel",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hdnea__=st=1795824315~exp=1795845915~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=9d5067b7ea86d1790eecc207eacce215e2686ee039ad475d0a92273770f9015b"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hdnea__=st=1795868716~exp=1795890316~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=c26f2fb6a10c0be6d623ac4e465e244e39c752aec7543400137f0c67e4e1a271"
         },
         {
             "channel_id": "1999",
@@ -5897,7 +5918,7 @@
             "channel_name": "Zee Zest HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=26706b94e821e52cf11474b980ec1a62a609c1c971cd31b50bb5ca5237bdf912"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868717~exp=1795890317~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=dbba7a9839b0b7a6232efa4dabf0dcec1d6bf059cef92cd30d689d9ddb5c6fc1"
         },
         {
             "channel_id": "2759",
@@ -6422,7 +6443,7 @@
             "channel_name": "Zee Thirai HD",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795824319~exp=1795845919~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=d384e1d6047f228fec051ce55b29ab92b377c29853916194f8c2a2f3db9032b0"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd?__hdnea__=st=1795868721~exp=1795890321~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=2f1d0cdfd30158002cdb3f9a16b4c53d9efcc998fbd1642a8c15835eac2d3dc7"
         },
         {
             "channel_id": "3053",
@@ -7290,7 +7311,7 @@
             "channel_name": "Star Vijay Super",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd?__hdnea__=st=1795824316~exp=1795845916~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=1fe6099304bda4b0a3ca6fc3e2cc733be7243486c04f3485e3fb58a2223fbdf0"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd?__hdnea__=st=1795868718~exp=1795890318~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=7080482b56d19ef569a46ae323971f3497d6f59f14271d76cf29269a34e35af4"
         },
         {
             "channel_id": "3266",
@@ -7325,7 +7346,7 @@
             "channel_name": "Star Movies Select",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1795824317~exp=1795845917~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=d27fe430ba80447ec6a991c4a490a36615177e080f6a11f30100143ac827f556"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd?__hdnea__=st=1795868719~exp=1795890319~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=5fba0b3f8f25dd2abd9ba7d042547b08767bf4499ff0dd8a26627f0ee9d6a82b"
         },
         {
             "channel_id": "3279",
@@ -7808,7 +7829,7 @@
             "channel_name": "Sony Ten 4 Kannada",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1795824320~exp=1795845920~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=9cd8c734a6c67b568bea69d6573f4b7b047f0f90dd7a1cf7b67459af391f0887"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1795868723~exp=1795890323~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=7b7f25e1276b7808741e970e5837e30075bf04211fcdf252130a1516b301a354"
         },
         {
             "channel_id": "155",
@@ -8819,123 +8840,137 @@
             "final_url": "https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_index.mpd"
         },
         {
-            "channel_id": "2nd-test---day-2---28-nov-2026--eng----india-tour-of-new-zealand-2026",
-            "channel_name": "2nd Test - Day 2 - 28 Nov 2026 [ENG] - India Tour of New Zealand 2026",
+            "channel_id": "4251151",
+            "channel_name": "ENG | Brescia Lions Vs Rome Gladiators",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4251151_english_hls_acdf23ee4415372_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "2nd-test---day-2---28-nov-2026--hin----india-tour-of-new-zealand-2026",
-            "channel_name": "2nd Test - Day 2 - 28 Nov 2026 [HIN] - India Tour of New Zealand 2026",
+            "channel_id": "4251058",
+            "channel_name": "ENG | Gulf Giants Vs Dubai Capitals",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2711/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4251058_english_hls_eefd7de0ee19658_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "2nd-test---day-2---28-nov-2026--tam----india-tour-of-new-zealand-2026",
-            "channel_name": "2nd Test - Day 2 - 28 Nov 2026 [TAM] - India Tour of New Zealand 2026",
+            "channel_id": "4250914",
+            "channel_name": "ENG | Muscat Thunders Women Vs Oca Invincibles Women",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2711/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250914_english_hls_351938102c15430_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "2nd-test---day-2---28-nov-2026--tel----india-tour-of-new-zealand-2026",
-            "channel_name": "2nd Test - Day 2 - 28 Nov 2026 [TEL] - India Tour of New Zealand 2026",
+            "channel_id": "4250971",
+            "channel_name": "ENG | Al Hazem Fc Vs Al Nassr Fc",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2711/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250971_english_hls_3f6d3e461972940_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "2nd-test---day-2---28-nov-2026--kan----india-tour-of-new-zealand-2026",
-            "channel_name": "2nd Test - Day 2 - 28 Nov 2026 [KAN] - India Tour of New Zealand 2026",
+            "channel_id": "4250017",
+            "channel_name": "ENG | Preston North End F.c. Vs Norwich City F.c.",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250017_english_hls_0f3078357e4413_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "bmw-australian-pga-championship---day-3---28-nov-2026--eng----dp-world-tour",
-            "channel_name": "BMW Australian PGA Championship - Day 3 - 28 Nov 2026 [ENG] - DP World Tour",
+            "channel_id": "4247698",
+            "channel_name": "[DRM] ENG | Real Betis Vs Rayo Vallecano",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_BMW2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795870631~acl=/*~id=89277689336598813862945798441058~hmac=d001d7874081e1b81d3fb5c65b5d4b31ea0c3a0014bf5fc348a8d86d998e9041"
+            "final_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247698_english_924643/ad-drm-h264/master.mpd"
         },
         {
-            "channel_id": "B0HKZV83V3",
-            "channel_name": "Unknown Match",
+            "channel_id": "4250972",
+            "channel_name": "ENG | Al Ettifaq Vs Al Hilal Sfc",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://a184live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprHeCUBhprChoUA2Zha2FtYWkCeChmaWQ6MDFhMjFmNzUtZGYxZi03MDI2LTkyNzYtMWRlNjdlNThjMWIxGQE4oQWhAngzLzMxb2xzcWhibXYvb3V0L3YxLzkyMTI1ZmMwNzA1NTQ4YTNiZDdkZGYxZTI3NGM3MjE5WCD95a5jMyJN45lbQvcCqYE4e9tBdLSnN6O2PBK5e5wEIQ/IAD/2e1ea33a8f504adebc61e72ad4b1724a/v1/dash/586794481471/nba_amzn1_dv_live_csid_baf2e1c6-0b85-4dab-bff3-ff97ee005d59_us-east-1_iad_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/31olsqhbmv/out/v1/92125fc0705548a3bd7ddf1e274c7219/cb2c6b41-2e27-4a46-bf36-cbc826de1a09-cenc.mpd?aws.sessionId=8a629f79-c17b-4757-8668-97e589359bb4"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250972_english_hls_c2c855bfe850786_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "B0HT2NW41M",
-            "channel_name": "Kansas State vs. NC State",
+            "channel_id": "4250018",
+            "channel_name": "ENG | West Bromwich Albion F.c. Vs Bristol City F.c.",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250018_english_hls_063cc6e05f15313_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "B0HLPZ7C1X",
-            "channel_name": "Predator Pro Billiard Series: San Antonio",
+            "channel_id": "4247707",
+            "channel_name": "[DRM] ENG | Malaga Vs Athletic Club",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc.mpd"
+            "final_url": "https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247707_english_390345/ad-drm-h264/master.mpd"
         },
         {
-            "channel_id": "B0HRS7G8BK",
-            "channel_name": "Triton Poker Series Cyprus-$50K PLO Mystery Bounty",
+            "channel_id": "4250888",
+            "channel_name": "ENG | Day 3",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd"
+            "final_url": "https://in-mc-vod.fancode.com/mumbai/4250888_english_hls_2b8e33f44e79993_1ta-di_h264/index.m3u8"
         },
         {
-            "channel_id": "B0HRYYWK61",
-            "channel_name": "USA BMX Pro Championship Finals",
+            "channel_id": "139524",
+            "channel_name": "[DRM] ENG | Practice 3",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
+            "final_url": "https://in-mc-flive.fancode.com/mumbai/139524_english_dash_87060_1drmta-di_h264/index.mpd"
         },
         {
-            "channel_id": "B0HQDQKR2S",
-            "channel_name": "OHL Hockey: North Bay Battalion vs Brampton Steelheads",
+            "channel_id": "chennaiyin-fc-vs-mumbai-city-fc---28-nov-2026--eng----mg-indian-super-league-2026-27",
+            "channel_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [ENG] - MG Indian Super League 2026-27",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kxpg5rl6v6/out/v1/8f60215ae257441e8b1cbe44c31839b1/cenc.mpd"
+            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795921038~acl=/*~id=02394383196326880388273835010718~hmac=d0691046f0e0192567faeb8f8329ec67eb5324bc12790923e2be662a7fbd4f84"
         },
         {
-            "channel_id": "B0HRSB5Q8Z",
-            "channel_name": "LIVE: BMW Australian PGA Championship Day 3",
+            "channel_id": "chennaiyin-fc-vs-mumbai-city-fc---28-nov-2026--hin----mg-indian-super-league-2026-27",
+            "channel_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [HIN] - MG Indian Super League 2026-27",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnxueephr4/out/v1/b0eeb77d4e1f4b02b4e3325fd712267e/cenc.mpd"
+            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795921038~acl=/*~id=02394383196326880388273835010718~hmac=d0691046f0e0192567faeb8f8329ec67eb5324bc12790923e2be662a7fbd4f84"
         },
         {
-            "channel_id": "B0HNYKHWWD",
-            "channel_name": "Western Colorado at Colorado Christian",
+            "channel_id": "chennaiyin-fc-vs-mumbai-city-fc---28-nov-2026--tam----mg-indian-super-league-2026-27",
+            "channel_name": "Chennaiyin FC vs Mumbai City FC - 28 Nov 2026 [TAM] - MG Indian Super League 2026-27",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nl9acyq8n3/out/v1/5dc4b6dd4c094ccb8c3c92e03e87cda7/cenc.mpd"
+            "final_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795921038~acl=/*~id=02394383196326880388273835010718~hmac=d0691046f0e0192567faeb8f8329ec67eb5324bc12790923e2be662a7fbd4f84"
         },
         {
-            "channel_id": "B0HMC669H2",
-            "channel_name": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
+            "channel_id": "B0HRTSR9XJ",
+            "channel_name": "Triton Poker Series Cyprus-$100K PLO Main Event",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utkibvcc9z/out/v1/31b17c839ec64da6a802d79ec5dd4f77/cenc.mpd"
+            "final_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd"
         },
         {
-            "channel_id": "B0HRS656C3",
-            "channel_name": "USAC Turkey Night Grand Prix at Ventura Raceway",
+            "channel_id": "B0HSJL6789",
+            "channel_name": "Wales vs. Japan",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d4bm3wili0/out/v1/0139d2336b32481b956ff21357e97f0d/cenc.mpd"
+            "final_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/emn1qibfun/out/v1/0e442a73dc9841158975a938f8b31087/cenc.mpd"
         },
         {
-            "channel_id": "B0HC7VZJWQ",
-            "channel_name": "Ireland vs. Australia",
+            "channel_id": "B0HSSQPY5V",
+            "channel_name": "Lincoln City vs. Wolverhampton Wanderers",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/z1mmauev4g/out/v1/40b826b7f7d449559a5e4e3c2ac3fca2/cenc.mpd"
+            "final_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
+        },
+        {
+            "channel_id": "B0HR5RY8HJ",
+            "channel_name": "International League T20 2026 - 10th Match - Dubai Capitals vs Gulf Giants",
+            "status": "success",
+            "http_code": 200,
+            "final_url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hew9euaay4/out/v1/fab4c018765d4574982ac6d67a51923a/cenc.mpd"
+        },
+        {
+            "channel_id": "B0HNY4H7R3",
+            "channel_name": "Italia: Final",
+            "status": "success",
+            "http_code": 200,
+            "final_url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd"
         }
     ],
     "failed_results": []
