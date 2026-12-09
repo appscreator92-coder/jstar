@@ -1,59 +1,49 @@
-from datetime import datetime, timedelta, timezone
+
+from datetime import datetime, timezone, timedelta
 import json
 import requests
 
+SOURCE_URL = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/sportsbiscuit.json"
+OUTPUT_FILE = "star1.json"
 
-def transform_jtv_data(json_url):
-  try:
-    response = requests.get(json_url, timeout=30)
-    response.raise_for_status()
-    data = response.json()
-  except Exception as e:
-    print(f"Error fetching data: {e}")
-    return None
+IST = timezone(timedelta(hours=5, minutes=30))
 
-  channels = data.get("channels", [])
-  total_channels = len(channels)
-  successful_results = []
+def transform_jtv_data():
+    try:
+        response = requests.get(
+            SOURCE_URL,
+            timeout=30,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+        response.raise_for_status()
+        data = response.json()
 
-  for ch in channels:
-    channel_id = ch.get("id")
-    channel_name = ch.get("name")
-    stream_url = ch.get("stream_url", "")
-    cookie = ch.get("cookie", "")
+        results = data.get("successful_results", [])
 
-    final_url = f"{stream_url}?{cookie}" if cookie else stream_url
+        output_data = {
+            "source_url": SOURCE_URL,
+            "total_channels": data.get("total_channels", 0),
+            "successful_channels": data.get("successful_channels", 0),
+            "failed_channels": data.get("failed_channels", 0),
+            "timestamp": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"),
+            "successful_results": results
+        }
 
-    channel_result = {
-        "channel_id": channel_id,
-        "channel_name": channel_name,
-        "status": "success",
-        "http_code": 200,
-        "final_url": final_url,
-    }
-    successful_results.append(channel_result)
+        with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+            json.dump(output_data, f, indent=4, ensure_ascii=False)
 
-  # Define Indian Standard Time (IST is UTC +5:30)
-  IST = timezone(timedelta(hours=5, minutes=30))
-  current_ist_time = datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S")
+        print("Successfully generated star1.json")
+        print(f"Total channels: {output_data['total_channels']}")
+        print(f"Successful: {output_data['successful_channels']}")
+        print(f"Failed: {output_data['failed_channels']}")
+        print(f"Exported: {len(results)}")
 
-  output_data = {
-      "source_url": json_url,
-      "total_channels": total_channels,
-      "successful_channels": total_channels,
-      "failed_channels": 0,
-      "timestamp": current_ist_time,
-      "successful_results": successful_results,
-  }
+        return True
 
-  return output_data
+    except Exception as e:
+        print(f"Error: {e}")
+        return False
 
 
 if __name__ == "__main__":
-  url = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/sportsbiscuit.json"
-  transformed_json = transform_jtv_data(url)
-
-  if transformed_json:
-    with open("star1.json", "w", encoding="utf-8") as f:
-      json.dump(transformed_json, f, indent=4)
-    print("Successfully generated star1.json")
+    transform_jtv_data()
