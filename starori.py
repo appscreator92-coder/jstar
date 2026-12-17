@@ -4,7 +4,7 @@ import json
 import requests
 
 SOURCE_URL = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/sportsbiscuit.json"
-OUTPUT_FILE = "star1.json"
+OUTPUT_FILE = "star2.json"
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
