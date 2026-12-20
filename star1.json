@@ -2992,7 +2992,7 @@
             "channel_name": "Asianet",
             "status": "success",
             "http_code": 200,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd?__hdnea__=st=1797589519~exp=1797611119~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=11f6f390ba94c38c5835273b5f322babb922e48cb8d374014bf1c57a304bcba8"
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd?__hdnea__=st=1796556918~exp=1796578518~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=7f3f758c99ac9097b7848d22f653b60060fcc476bc7a412acc5d27bd572938c2"
         },
         {
             "channel_id": "1119",
