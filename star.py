@@ -1,7 +1,7 @@
 
-import requests
+import sys
 import json
-import time
+import requests
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -11,10 +11,8 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 
 API_URL = "https://stream4liv.netlify.app/api/gio?force=true"
 
-OUTPUT_FILE = "star1.json"
-
 MAX_WORKERS = 20
-TIMEOUT = 15
+TIMEOUT = 20
 
 DEFAULT_USER_AGENT = (
     "JioTVPlus/2.8.4_2076/PlugX(PlugX;JioSTB) "
@@ -22,51 +20,72 @@ DEFAULT_USER_AGENT = (
 )
 
 # ==========================================
-# FETCH CHANNEL DATA
+# LOGGING
+# Progress goes to stderr.
+# stdout contains JSON only.
 # ==========================================
 
-print("Fetching JioTV API...")
+def log(message):
+    print(message, file=sys.stderr, flush=True)
 
-try:
+
+# ==========================================
+# FETCH API
+# ==========================================
+
+def fetch_channels():
+
+    log("Fetching JioTV API...")
+
+    headers = {
+        "User-Agent": DEFAULT_USER_AGENT,
+        "Accept": "application/json"
+    }
+
     response = requests.get(
         API_URL,
-        headers={"User-Agent": DEFAULT_USER_AGENT},
-        timeout=30
+        headers=headers,
+        timeout=40
     )
+
     response.raise_for_status()
 
-    api_data = response.json()
-    channels = api_data.get("channels", [])
+    data = response.json()
+
+    channels = data.get("channels", [])
 
     if not isinstance(channels, list):
-        raise ValueError("Invalid channels format in API response")
+        raise ValueError("Invalid API channels format")
 
-    print(f"Total channels found: {len(channels)}")
+    log(f"Channels found: {len(channels)}")
 
-except Exception as e:
-    print(f"API Error: {e}")
-    raise SystemExit(1)
+    return channels
 
 
 # ==========================================
-# CHECK EACH CHANNEL
+# CHECK INDIVIDUAL CHANNEL
 # ==========================================
 
 def check_channel(channel):
 
     channel_id = str(
         channel.get("raw_id")
-        or channel.get("id", "")
+        or channel.get("id")
+        or ""
     )
 
     channel_name = channel.get("name", "Unknown")
+
     stream_url = (
         channel.get("stream_url")
         or channel.get("url")
         or ""
     )
 
-    user_agent = channel.get("userAgent") or DEFAULT_USER_AGENT
+    user_agent = (
+        channel.get("userAgent")
+        or DEFAULT_USER_AGENT
+    )
 
     result = {
         "channel_id": channel_id,
@@ -77,18 +96,19 @@ def check_channel(channel):
     }
 
     if not stream_url:
-        result["error"] = "Stream URL missing"
+        result["error"] = "Missing stream URL"
         return result
 
     headers = {
         "User-Agent": user_agent,
         "Accept": "*/*",
-        "Connection": "keep-alive"
+        "Connection": "keep-alive",
+        "Range": "bytes=0-0"
     }
 
     try:
-        # Test the actual stream URL
-        r = requests.get(
+
+        response = requests.get(
             stream_url,
             headers=headers,
             timeout=TIMEOUT,
@@ -96,115 +116,180 @@ def check_channel(channel):
             stream=True
         )
 
-        result["http_code"] = r.status_code
-        result["final_url"] = r.url
+        result["http_code"] = response.status_code
+        result["final_url"] = response.url
 
-        if 200 <= r.status_code < 300:
+        if 200 <= response.status_code < 300:
+
             result["status"] = "success"
-        else:
-            result["error"] = r.reason
 
-        r.close()
+        else:
+
+            result["error"] = (
+                response.reason or "HTTP Error"
+            )
+
+        response.close()
 
     except requests.exceptions.Timeout:
-        result["error"] = "Timeout"
+
+        result["error"] = "Request Timeout"
 
     except requests.exceptions.ConnectionError:
+
         result["error"] = "Connection Error"
 
+    except requests.exceptions.RequestException as e:
+
+        result["error"] = str(e)
+
     except Exception as e:
+
         result["error"] = str(e)
 
     return result
 
 
 # ==========================================
-# MULTITHREADED TESTING
+# MAIN PROCESS
 # ==========================================
 
-successful_results = []
-failed_results = []
+def main():
 
-completed = 0
-total = len(channels)
+    channels = fetch_channels()
 
-print("\nChecking channel streams...\n")
+    total = len(channels)
 
-with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+    successful_results = []
+    failed_results = []
 
-    futures = {
-        executor.submit(check_channel, channel): channel
-        for channel in channels
-    }
+    log("Starting channel verification...")
 
-    for future in as_completed(futures):
+    # Preserve original channel ordering
+    results = [None] * total
 
-        result = future.result()
-        completed += 1
+    with ThreadPoolExecutor(
+        max_workers=MAX_WORKERS
+    ) as executor:
+
+        futures = {
+            executor.submit(check_channel, channel): index
+            for index, channel in enumerate(channels)
+        }
+
+        completed = 0
+
+        for future in as_completed(futures):
+
+            index = futures[future]
+
+            try:
+                result = future.result()
+
+            except Exception as e:
+
+                channel = channels[index]
+
+                result = {
+                    "channel_id": str(
+                        channel.get("raw_id")
+                        or channel.get("id")
+                        or ""
+                    ),
+                    "channel_name": channel.get(
+                        "name", "Unknown"
+                    ),
+                    "status": "failed",
+                    "http_code": 0,
+                    "final_url": (
+                        channel.get("stream_url")
+                        or channel.get("url")
+                        or ""
+                    ),
+                    "error": str(e)
+                }
+
+            results[index] = result
+
+            completed += 1
+
+            log(
+                f"[{completed}/{total}] "
+                f"{result['status'].upper()} - "
+                f"{result['channel_name']} "
+                f"({result['http_code']})"
+            )
+
+    # ======================================
+    # SEPARATE SUCCESS AND FAILED RESULTS
+    # ======================================
+
+    for result in results:
 
         if result["status"] == "success":
+
             successful_results.append(result)
-            status = "OK"
+
         else:
+
             failed_results.append(result)
-            status = "FAILED"
 
-        print(
-            f"[{completed}/{total}] "
-            f"{status} - {result['channel_name']} "
-            f"({result['http_code']})"
-        )
+    # ======================================
+    # GENERATE REPORT
+    # ======================================
 
+    report = {
 
-# ==========================================
-# GENERATE JSON REPORT
-# ==========================================
+        "source_url": API_URL,
 
-# Preserve original API channel order
-order = {
-    str(c.get("raw_id") or c.get("id", "")): i
-    for i, c in enumerate(channels)
-}
+        "total_channels": total,
 
-successful_results.sort(
-    key=lambda x: order.get(x["channel_id"], 999999)
-)
+        "successful_channels": len(
+            successful_results
+        ),
 
-failed_results.sort(
-    key=lambda x: order.get(x["channel_id"], 999999)
-)
+        "failed_channels": len(
+            failed_results
+        ),
 
-report = {
-    "source_url": API_URL,
-    "total_channels": total,
-    "successful_channels": len(successful_results),
-    "failed_channels": len(failed_results),
-    "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-    "successful_results": successful_results,
-    "failed_results": failed_results
-}
+        "timestamp": datetime.now().strftime(
+            "%Y-%m-%d %H:%M:%S"
+        ),
 
-with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
+        "successful_results": successful_results,
+
+        "failed_results": failed_results
+    }
+
+    # Print pure JSON to stdout
     json.dump(
         report,
-        f,
+        sys.stdout,
         indent=4,
         ensure_ascii=False
     )
 
+    sys.stdout.write("\n")
+    sys.stdout.flush()
+
+    log("----------------------------------")
+    log(f"Total: {total}")
+    log(f"Successful: {len(successful_results)}")
+    log(f"Failed: {len(failed_results)}")
+    log("JSON report generated successfully.")
+
 
 # ==========================================
-# SUMMARY
+# ENTRY POINT
 # ==========================================
 
-print("\n================================")
-print("         FINAL REPORT")
-print("================================")
+if __name__ == "__main__":
 
-print(f"Total Channels     : {total}")
-print(f"Successful         : {len(successful_results)}")
-print(f"Failed             : {len(failed_results)}")
+    try:
 
-print(f"\nJSON saved as: {OUTPUT_FILE}")
+        main()
 
-print("================================")
+    except Exception as e:
+
+        log(f"FATAL ERROR: {e}")
+        sys.exit(1)
