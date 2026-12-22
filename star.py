@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 # CONFIGURATION
 # ==========================================
 
-API_URL = "https://stream4liv.netlify.app/api/gio?force=true"
+API_URL = "https://stream4liv.netlify.app/api/channels"
 
 MAX_WORKERS = 20
 TIMEOUT = 20
@@ -52,12 +52,28 @@ def fetch_channels():
 
     data = response.json()
 
-    channels = data.get("channels", [])
+    # Direct JSON array
+    if isinstance(data, list):
+        channels = data
+
+    # Support object format too
+    elif isinstance(data, dict):
+        channels = data.get("channels", [])
+
+    else:
+        raise ValueError("Invalid API response format")
 
     if not isinstance(channels, list):
         raise ValueError("Invalid API channels format")
 
-    log(f"Channels found: {len(channels)}")
+    # Only process Jio channels
+    channels = [
+        channel for channel in channels
+        if isinstance(channel, dict)
+        and str(channel.get("source", "")).lower() == "jio"
+    ]
+
+    log(f"Jio channels found: {len(channels)}")
 
     return channels
 
@@ -73,6 +89,10 @@ def check_channel(channel):
         or channel.get("id")
         or ""
     )
+
+    # Remove jio- prefix if raw_id is unavailable
+    if channel_id.startswith("jio-"):
+        channel_id = channel_id[4:]
 
     channel_name = channel.get("name", "Unknown")
 
@@ -163,7 +183,7 @@ def main():
     successful_results = []
     failed_results = []
 
-    log("Starting channel verification...")
+    log("Starting Jio channel verification...")
 
     # Preserve original channel ordering
     results = [None] * total
@@ -184,18 +204,24 @@ def main():
             index = futures[future]
 
             try:
+
                 result = future.result()
 
             except Exception as e:
 
                 channel = channels[index]
 
+                channel_id = str(
+                    channel.get("raw_id")
+                    or channel.get("id")
+                    or ""
+                )
+
+                if channel_id.startswith("jio-"):
+                    channel_id = channel_id[4:]
+
                 result = {
-                    "channel_id": str(
-                        channel.get("raw_id")
-                        or channel.get("id")
-                        or ""
-                    ),
+                    "channel_id": channel_id,
                     "channel_name": channel.get(
                         "name", "Unknown"
                     ),
@@ -276,7 +302,7 @@ def main():
     log(f"Total: {total}")
     log(f"Successful: {len(successful_results)}")
     log(f"Failed: {len(failed_results)}")
-    log("JSON report generated successfully.")
+    log("Jio JSON report generated successfully.")
 
 
 # ==========================================
