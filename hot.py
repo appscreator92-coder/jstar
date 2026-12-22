@@ -1,12 +1,34 @@
 
 from datetime import datetime
 import json
+import re
 import sys
 from zoneinfo import ZoneInfo
+
 import requests
 
-URL = "https://stream4liv.netlify.app/api/hotstar"
+URL = "https://stream4liv.netlify.app/api/channels"
 OUTPUT_FILE = "hot.json"
+
+
+def extract_hdntl(channel):
+    # Check cookie first, then stream URLs
+    sources = [
+        channel.get("cookie", ""),
+        channel.get("stream_url", ""),
+        channel.get("url", "")
+    ]
+
+    for source in sources:
+        if not isinstance(source, str):
+            continue
+
+        match = re.search(r'hdntl=[^;\s,"&]+', source)
+
+        if match:
+            return match.group(0)
+
+    return ""
 
 
 def main() -> int:
@@ -17,23 +39,38 @@ def main() -> int:
             timeout=(5, 15)
         )
         response.raise_for_status()
-
         data = response.json()
 
     except (requests.RequestException, ValueError) as exc:
         print(f"Failed to fetch API: {exc}", file=sys.stderr)
         return 1
 
-    channels = data.get("channels", [])
-
-    if not channels:
-        print("No channels found in API response.", file=sys.stderr)
+    if not isinstance(data, list):
+        print("Invalid API response.", file=sys.stderr)
         return 1
 
-    cookie_value = channels[0].get("cookie", "").strip()
+    # Find Hotstar channels
+    hotstar_channels = [
+        channel for channel in data
+        if isinstance(channel, dict)
+        and str(channel.get("group", "")).strip().lower() == "hotstar"
+    ]
+
+    if not hotstar_channels:
+        print("No Hotstar group found.", file=sys.stderr)
+        return 1
+
+    # Extract first available HDNTL token
+    cookie_value = ""
+
+    for channel in hotstar_channels:
+        cookie_value = extract_hdntl(channel)
+
+        if cookie_value:
+            break
 
     if not cookie_value:
-        print("Cookie not found in first channel.", file=sys.stderr)
+        print("Hotstar HDNTL token not found.", file=sys.stderr)
         return 1
 
     ist_now = datetime.now(
@@ -41,12 +78,8 @@ def main() -> int:
     ).strftime("%H:%M %d-%m-%Y")
 
     payload = [
-        {
-            "last_updated": ist_now
-        },
-        {
-            "cookie": cookie_value
-        }
+        {"last_updated": ist_now},
+        {"cookie": cookie_value}
     ]
 
     try:
@@ -57,8 +90,9 @@ def main() -> int:
         print(f"Failed to write {OUTPUT_FILE}: {exc}", file=sys.stderr)
         return 1
 
-    print(f"Successfully updated {OUTPUT_FILE}")
-    print(f"Last updated: {ist_now} IST")
+    print("Successfully updated", OUTPUT_FILE)
+    print("Hotstar channels found:", len(hotstar_channels))
+    print("Last updated:", ist_now, "IST")
 
     return 0
 
