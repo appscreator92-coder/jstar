@@ -3,35 +3,35 @@
     "total_channels": 1155,
     "successful_channels": 4,
     "failed_channels": 1151,
-    "timestamp": "2026-12-22 01:45:51",
+    "timestamp": "2026-12-22 02:58:13",
     "successful_results": [
         {
             "channel_id": "301847",
             "channel_name": "MN+ HD",
             "status": "success",
             "http_code": 206,
-            "final_url": "https://times-live-jio.vgcdn.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389"
+            "final_url": "https://times-live-jio.vgcdn.net/mnplus_wv_drm/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f"
         },
         {
             "channel_id": "301845",
             "channel_name": "MNX HD",
             "status": "success",
             "http_code": 206,
-            "final_url": "https://times-live-jio.vgcdn.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389"
+            "final_url": "https://times-live-jio.vgcdn.net/mnxhd_wv_drm/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f"
         },
         {
             "channel_id": "301841",
             "channel_name": "Movies Now HD",
             "status": "success",
             "http_code": 206,
-            "final_url": "https://times-live-jio.vgcdn.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389"
+            "final_url": "https://times-live-jio.vgcdn.net/moviesnow_wv_drm/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f"
         },
         {
             "channel_id": "301846",
             "channel_name": "Romedy Now",
             "status": "success",
             "http_code": 206,
-            "final_url": "https://times-live-jio.vgcdn.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389"
+            "final_url": "https://times-live-jio.vgcdn.net/romedynow_wv_drm/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f"
         }
     ],
     "failed_results": [
@@ -4392,7 +4392,7 @@
             "channel_name": "Sony Sports Ten 1 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=2c47a5d822b08f5dbb5e80996a3afc75693c2401ecc106954f38808873a6c4ae",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen1HDSTB_BTS/WDVLive/*~hmac=afaf2251940d9af0f05280a1f829536caaba982a5e19aaabb49e3f462afc0783",
             "error": "Forbidden"
         },
         {
@@ -4408,7 +4408,7 @@
             "channel_name": "Sony Sports Ten 5 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen5HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen5HDSTB_BTS/WDVLive/*~hmac=db10cc3aebb65b8a75aef25155625b8be9b0efd2d52929e732761308b010b78c",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen5HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen5HDSTB_BTS/WDVLive/*~hmac=45f2030bcbbbee401fff616b8356152edf39c53e6d0d10231a8c491009f42eb6",
             "error": "Forbidden"
         },
         {
@@ -4488,7 +4488,7 @@
             "channel_name": "Star Sports Select 1 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=828392bcabf26f73f6b7516711d2213284c52bc60ec5d0dbe30940ccec31cd07",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=1034a64b62f7940829f9dcc32c3bbea6d09c2d3751db377d4896624b2dd93d1b",
             "error": "Forbidden"
         },
         {
@@ -4552,7 +4552,7 @@
             "channel_name": "Star Sports 1 Hindi HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=8f434eda2cc63ece76af480275a2d50cb2c416a054b90cff83dd4494354e446e",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=254b51a48a1571cb8e064c5d743e2098a11121095d5010c03f3681d59a0fdd5e",
             "error": "Forbidden"
         },
         {
@@ -4560,7 +4560,7 @@
             "channel_name": "Star Sports 1 Hindi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=41fb0d24fbd04656ddcbd52e0313b4c4dba4ddcac484e27367a421a9474aff7f",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=5ea25d65bea45e89741bf7394babbd3e7d34535f33bff1f11f55366a247ab9eb",
             "error": "Forbidden"
         },
         {
@@ -4592,7 +4592,7 @@
             "channel_name": "Star Sports 2",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=0ec43945720d7c0ef4d240669edb40981c6ffbe231ff12aa79f806e7e4dfbf50",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=f48c990d0152287bdbe4c865eb6a51366bff2b21e157b758263fb7cd2f413c7e",
             "error": "Forbidden"
         },
         {
@@ -4608,7 +4608,7 @@
             "channel_name": "Sony Sports Ten 2 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/*~hmac=7455baf79416d602092948ad3f2dccb183013e4df6901d7bdef52a5384a65e6c",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen2HDSTB_BTS/WDVLive/*~hmac=f03718e39ee892b18d27f27b47c0598f30eab603cd0acce2e90ae9604c65f0ea",
             "error": "Forbidden"
         },
         {
@@ -4616,7 +4616,7 @@
             "channel_name": "Star Sports Khel",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=5fb6f5a0e26b790a39ea1470efabd1154bb034dfe9b0c6f487cdda4717ae0cb9",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=7edfab5f16fe2ff7cc6efb5fc17e5e60f9839da40ec270a0c155008b183a4299",
             "error": "Forbidden"
         },
         {
@@ -4624,7 +4624,7 @@
             "channel_name": "Star Sports 2 Hindi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=6075d680b8d166d49fde6d36e6c1a231552b2223bb5e92fa5290773865804d15",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1797907974~exp=1797929574~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=2ab2940f876751575dc77f3d41183b3c303a65e6c514d34a9acdcd068e0fb108",
             "error": "Forbidden"
         },
         {
@@ -4632,7 +4632,7 @@
             "channel_name": "Star Sports 2 Kannada",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=a759948915cc18b1835a1f4080f37ab9113372864b4b6450c313a896697f1a9a",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=35ccfc6c3b9e629b524c6fb95a1df0eb3459ad91a2fafb1ef90cc825c042d10b",
             "error": "Forbidden"
         },
         {
@@ -4656,7 +4656,7 @@
             "channel_name": "Sony Sports Ten 3 Hindi HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=ebe93c9f738b36af8a925324a5f1c577418d021f30aab2cf03673cafbec32767",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen3HinHDSTB_BTS/WDVLive/*~hmac=e4aa719d741221dbca8220737765fe5262c0882b4b89adadb12897155f5a294d",
             "error": "Forbidden"
         },
         {
@@ -4664,7 +4664,7 @@
             "channel_name": "Star Sports 1 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=cc92d6558e81bca29dbb29d2a31f4ba3af3b3d6e02a98d003666a7e45acaec86",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=25f8be781e1b0ee4c0b84c6b3012316e117da4fab26ee0d9e091905d39e3acf8",
             "error": "Forbidden"
         },
         {
@@ -4672,7 +4672,7 @@
             "channel_name": "Star Sports 2 Tamil HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=3e8630cde8931c71664463c519ad9384100622f96fa4f801cbd965c0a668b8ab",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=bc8a35efb9babb62d0e78a0e88fef94251480d8878dfdd598ffc79f50e346853",
             "error": "Forbidden"
         },
         {
@@ -4680,7 +4680,7 @@
             "channel_name": "Star Sports Select 2",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=d48a736afe5f7f60c9a39eff05dab4d1c66abcb3dfd1e1edd2107a3accf8fe44",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=8c282870b055ba6a6d3e432b72b93e45237df504b60ce3b1549229239d1bf556",
             "error": "Forbidden"
         },
         {
@@ -4688,7 +4688,7 @@
             "channel_name": "Star Sports 1 Kannada",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=6a374c26547d153f7bb0c272dc777a9df7c8a0b68f074a32120fad77231805f7",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=ad2c1dba38417b025ad3e23ae64a3c47036cdd01e81309db89c28956645de263",
             "error": "Forbidden"
         },
         {
@@ -4696,7 +4696,7 @@
             "channel_name": "Star Sports 1 Telugu HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=0ecb1a6f5eb9caa230ac9621faab94b9fbf24532ee7ef8c6f823f05f1f8edc1a",
             "error": "Forbidden"
         },
         {
@@ -4704,7 +4704,7 @@
             "channel_name": "Star Sports 2 Hindi HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=685064fc573b724a8a82c3934da1f8d21926d004f88a5efe8ef3d30e05636ffe",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=5abf70e8773497e4963f31869c62c69df7c30c2373cb3094a101ac2afcf13b28",
             "error": "Forbidden"
         },
         {
@@ -4712,7 +4712,7 @@
             "channel_name": "Sony Sports Ten 4 Tamil",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/*~hmac=aa0dcfc26821cf6a638665acf6f0d4a1a04c63f1fdcad17a567d2593d1b8929a",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen4TamSTB_BTS/WDVLive/*~hmac=d1b6a02f70768364b9109ba95e89a354e772e70a5892421965af29a8b4b6ea09",
             "error": "Forbidden"
         },
         {
@@ -4720,7 +4720,7 @@
             "channel_name": "Star Sports 1",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=b93bfdc8478cdeb500b7b7e20bbfd25c38b3b6764d84d84349469980ee815d7e",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=ea41a081f2b64530c5647e4487c7c771097ccaacd103cc5e328efd582d09fc92",
             "error": "Forbidden"
         },
         {
@@ -4728,7 +4728,7 @@
             "channel_name": "Star Sports 3",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=bdb5dda30c8ac8ad0bc848c115633b50c6ea45380959ed1f7e32b059d949c3b5",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=6a48a9166cd68f9457f5cfccbc61b565dc9a4e373ee09d83962735a3b0effe6c",
             "error": "Forbidden"
         },
         {
@@ -4744,7 +4744,7 @@
             "channel_name": "Star Sports 1 Telugu",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=6ec912997a00f31e1131373d6c88f491412874ff7f773c615eaf506bd2bdd4e4",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=ed782ec75c1bc74f7d4ab324fca249f85b4ba8b30104f5cf8d4dce1c33d89cbe",
             "error": "Forbidden"
         },
         {
@@ -4760,7 +4760,7 @@
             "channel_name": "Star Sports 2 HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=1cc8aca4eed400da8ebca9e719bab70369e8c1513954e5d0018f10bde7850e42",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1797907973~exp=1797929573~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=a0ca34f44adafe0eb618a4043fb3c7ddab4d99734b07b116b728e1c497c7acb8",
             "error": "Forbidden"
         },
         {
@@ -4784,7 +4784,7 @@
             "channel_name": "Sony Sports Ten 4 Telugu",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/*~hmac=9562d4c5f305509b6ec21d67adc6c5a35f8af73c79f228c391396086457dfdf6",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonySportsTen4TelSTB_BTS/WDVLive/*~hmac=569a8af32c9c5c238a7785575e7b771defb76abe3747860ee22ca5a5ecf200aa",
             "error": "Forbidden"
         },
         {
@@ -4792,7 +4792,7 @@
             "channel_name": "Star Sports 1 Tamil",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=e35803a03effa99bcb5306bc4b327c73debda434bc379125a1b62936d01dc225",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=74ec8f17aaa79a695a1d354f04d192de157f693b5dc60749317c26b7475cec37",
             "error": "Forbidden"
         },
         {
@@ -4848,7 +4848,7 @@
             "channel_name": "Star Sports 2 Telugu HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=29a97c57e8bd8e4f5e2f387f7c3f1341cbe66e0dc5e938f422b240feb5d3122d",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -4888,7 +4888,7 @@
             "channel_name": "Star Sports Select 1",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=02942cb30ca9c35eaf0ee3d6dc24fb2a21d333d1fbc2f0796a555a8b0f507e0a",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=5959c801d3df2fe2862cdeed25e2514734daee499fe3529b178ed669a4bf3ecb",
             "error": "Forbidden"
         },
         {
@@ -4912,7 +4912,7 @@
             "channel_name": "Sony Sports Ten 4 Kannada",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1797900532~exp=1797922132~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=5230d95939b02ec0226ae352a15a84c9b742b06445e1b106404ab1829193be89",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd?__hdnea__=st=1797907972~exp=1797929572~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=289fbe34a4418bfaa3c98a821b5fc8d69b4f5870eb49836a2a75cf7db7f134f6",
             "error": "Forbidden"
         },
         {
@@ -4920,7 +4920,7 @@
             "channel_name": "Star Sports 2 Tamil",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=fc00fc90479a58028235d9044cce0513af4e8877b406787f496c9c3552e807b5",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=afdd572b4e5e8c84455143d224f3a25ffc04ef9597e6dfe6be6fa0b89f1bf2b5",
             "error": "Forbidden"
         },
         {
@@ -5000,7 +5000,7 @@
             "channel_name": "Star Sports 1 Tamil HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=f67488700e909be30936a1ba9a6296dae74bc9de53654a232361be542ccd13ba",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=610a652d094bb24442e423cfca197eec6d082a55f4c3108fd4c31a59b0de1b12",
             "error": "Forbidden"
         },
         {
@@ -5128,7 +5128,7 @@
             "channel_name": "Naaptol Hindi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Naaptol_Barker_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Naaptol_Barker_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -5464,7 +5464,7 @@
             "channel_name": "Star Sports 2 Telugu",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=d7d603e9820f8edcdfde47791a62152a0b62c81bb5c616f3e41756c63b30b1c0",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd?__hdnea__=st=1797907975~exp=1797929575~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=b2c73a7129671db73f748cbfb05976f7e9e49be9b7ba6b3d8b0b58d1b4af4fbc",
             "error": "Forbidden"
         },
         {
@@ -5928,7 +5928,7 @@
             "channel_name": "Sanatan Vedic TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sanatan_Vedic_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sanatan_Vedic_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7240,7 +7240,7 @@
             "channel_name": "Taaza TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Taaza_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Taaza_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7304,7 +7304,7 @@
             "channel_name": "Live Samachar Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/livesamacharbharat/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7328,7 +7328,7 @@
             "channel_name": "JUS Hindi HD",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/JUS_HINDI_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/JUS_HINDI_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7352,7 +7352,7 @@
             "channel_name": "Dagdusheth Ganpati - Pune",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Dagdusheth_Ganpati/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Dagdusheth_Ganpati/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7368,7 +7368,7 @@
             "channel_name": "Headlines Tripura",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/headlinestripura/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7376,7 +7376,7 @@
             "channel_name": "Surya Samachar",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Surya_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7424,7 +7424,7 @@
             "channel_name": "BBC News Hindi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7440,7 +7440,7 @@
             "channel_name": "News Only",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Only_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Only_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7448,7 +7448,7 @@
             "channel_name": "9 Bharat Samachar",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/9_Bharat_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/9_Bharat_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7456,7 +7456,7 @@
             "channel_name": "Samachar Today",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Samachar_Today_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Samachar_Today_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7464,7 +7464,7 @@
             "channel_name": "AB News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7472,7 +7472,7 @@
             "channel_name": "P News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/P_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/P_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7512,7 +7512,7 @@
             "channel_name": "AB Star News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abstarnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7520,7 +7520,7 @@
             "channel_name": "Samachar 24",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/samachar24/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/samachar24/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7528,7 +7528,7 @@
             "channel_name": "Tara TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/taratv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/taratv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7536,7 +7536,7 @@
             "channel_name": "Real News Kerala",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Real_News_Kerala_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Real_News_Kerala_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7560,7 +7560,7 @@
             "channel_name": "C News Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/cnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/cnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7568,7 +7568,7 @@
             "channel_name": "Prime TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/primetv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/primetv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7584,7 +7584,7 @@
             "channel_name": "Shri Hingulambika Devi Temple",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_Hingulambika_Devi_Temple_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_Hingulambika_Devi_Temple_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7592,7 +7592,7 @@
             "channel_name": "24HrsTV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/24HrsTV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/24HrsTV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7600,7 +7600,7 @@
             "channel_name": "Buletin India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Buletin_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Buletin_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7616,7 +7616,7 @@
             "channel_name": "Aryan TV National",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aryan_TV_National_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aryan_TV_National_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7624,7 +7624,7 @@
             "channel_name": "VR Live",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VRLive_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VRLive_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7632,7 +7632,7 @@
             "channel_name": "Shri Amarnathji Shrine Board",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_Amarnath_Shrine_Board_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_Amarnath_Shrine_Board_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7640,7 +7640,7 @@
             "channel_name": "National News Sattaxpress",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_News_Sattaxpress_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_News_Sattaxpress_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7648,7 +7648,7 @@
             "channel_name": "Jan Setu News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/jansetunews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/jansetunews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7656,7 +7656,7 @@
             "channel_name": "News 24 MP CH",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NEWS_24_MPCG_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NEWS_24_MPCG_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7664,7 +7664,7 @@
             "channel_name": "Pratham Khabar 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/prathamkhabar24x7/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/prathamkhabar24x7/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7680,7 +7680,7 @@
             "channel_name": "Today 24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7696,7 +7696,7 @@
             "channel_name": "Express News Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ENB_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ENB_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7704,7 +7704,7 @@
             "channel_name": "Global India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Global_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Global_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7712,7 +7712,7 @@
             "channel_name": "VNM TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VNM_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VNM_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7720,7 +7720,7 @@
             "channel_name": "ABC News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abcnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/abcnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7728,7 +7728,7 @@
             "channel_name": "Top News Marathi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/topnewsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7752,7 +7752,7 @@
             "channel_name": "BS9 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BS9_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BS9_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7760,7 +7760,7 @@
             "channel_name": "News 21",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/news21/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/news21/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7768,7 +7768,7 @@
             "channel_name": "IN 24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/in24news/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7776,7 +7776,7 @@
             "channel_name": "News India TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NewsIndiaTV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NewsIndiaTV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7784,7 +7784,7 @@
             "channel_name": "Global Punjab",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/globalpunjab/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7792,7 +7792,7 @@
             "channel_name": "Raatdin Bangla",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/raatdinbangla/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7816,7 +7816,7 @@
             "channel_name": "Shemaroo Umang",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_Umang_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shemaroo_Umang_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7824,7 +7824,7 @@
             "channel_name": "Globe TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Globe_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Globe_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7832,7 +7832,7 @@
             "channel_name": "Samay Kolkata",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/samaykolkata/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/samaykolkata/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7840,7 +7840,7 @@
             "channel_name": "Media9",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Media9_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Media9_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7848,7 +7848,7 @@
             "channel_name": "Raftaar Samay",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Raftaar_Samay_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Raftaar_Samay_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7864,7 +7864,7 @@
             "channel_name": "Firstpost",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Firstpost_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Firstpost_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7872,7 +7872,7 @@
             "channel_name": "TTN24",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ttn24_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ttn24_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7880,7 +7880,7 @@
             "channel_name": "Vande Bharat News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/vandebharatnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/vandebharatnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7888,7 +7888,7 @@
             "channel_name": "E News79",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/E_News79_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/E_News79_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7920,7 +7920,7 @@
             "channel_name": "Sacchi Report",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sacchi_Report_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sacchi_Report_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7936,7 +7936,7 @@
             "channel_name": "IN24 Live",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/IN24_Live_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/IN24_Live_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7944,7 +7944,7 @@
             "channel_name": "BHI Channel",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/bhichannel/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/bhichannel/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7952,7 +7952,7 @@
             "channel_name": "Rashtra Live Prime",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7960,7 +7960,7 @@
             "channel_name": "Update India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Update_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Update_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7968,7 +7968,7 @@
             "channel_name": "Tar TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Tar_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Tar_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -7992,7 +7992,7 @@
             "channel_name": "TNI24",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TNI24_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TNI24_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8000,7 +8000,7 @@
             "channel_name": "IPN News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/IPN_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/IPN_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8008,7 +8008,7 @@
             "channel_name": "Bangla Jago",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bangla_Jago_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bangla_Jago_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8024,7 +8024,7 @@
             "channel_name": "Janadesh News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Janadesh_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Janadesh_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8032,7 +8032,7 @@
             "channel_name": "News 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8040,7 +8040,7 @@
             "channel_name": "Indian News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/indiannews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/indiannews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8048,7 +8048,7 @@
             "channel_name": "Navsarjan Sanskruti News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nav_Sanskruti_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nav_Sanskruti_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8056,7 +8056,7 @@
             "channel_name": "Today 24 News UPUK",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_TV24_UPUK_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_TV24_UPUK_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8064,7 +8064,7 @@
             "channel_name": "Bharat Nation",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bharat_Nation_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bharat_Nation_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8072,7 +8072,7 @@
             "channel_name": "Raapchik",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Captain_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Captain_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8096,7 +8096,7 @@
             "channel_name": "KBC News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/kbcnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8104,7 +8104,7 @@
             "channel_name": "National Tv India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_Tv_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/National_Tv_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8112,7 +8112,7 @@
             "channel_name": "Smriti Patra TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Smriti_Patra_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Smriti_Patra_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8128,7 +8128,7 @@
             "channel_name": "ATV India News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ATV_INDIA_NEWS_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ATV_INDIA_NEWS_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8136,7 +8136,7 @@
             "channel_name": "SB News 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SB_News_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/SB_News_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8152,7 +8152,7 @@
             "channel_name": "Rajya 24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rajya_24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rajya_24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8160,7 +8160,7 @@
             "channel_name": "VST India News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VST_India_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VST_India_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8168,7 +8168,7 @@
             "channel_name": "DKP News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DKP_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/DKP_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8176,7 +8176,7 @@
             "channel_name": "Khabar 24x7 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Khabar_24x7_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Khabar_24x7_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8184,7 +8184,7 @@
             "channel_name": "Sky India Tv",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sky_India_Tv_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sky_India_Tv_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8192,7 +8192,7 @@
             "channel_name": "Lok Manch Marathi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Lok_manch_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Lok_manch_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8200,7 +8200,7 @@
             "channel_name": "Shri News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Shri_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8208,7 +8208,7 @@
             "channel_name": "India 24x7 Aap Tak TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aap_Tak_tv_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aap_Tak_tv_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8216,7 +8216,7 @@
             "channel_name": "Khabar 70",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Khabar_70_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Khabar_70_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8224,7 +8224,7 @@
             "channel_name": "News 24 Tass",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_24_Tass_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_24_Tass_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8232,7 +8232,7 @@
             "channel_name": "AOne News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aone_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Aone_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8240,7 +8240,7 @@
             "channel_name": "Chanakya News India Rajasthan",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindiarajasthan/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindiarajasthan/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8248,7 +8248,7 @@
             "channel_name": "S Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bharat_Times_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Bharat_Times_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8256,7 +8256,7 @@
             "channel_name": "News Marathi 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/newsmarathi/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8264,7 +8264,7 @@
             "channel_name": "Chanakya News National",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindianational/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindianational/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8272,7 +8272,7 @@
             "channel_name": "Public Asia",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Public_Asia_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Public_Asia_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8280,7 +8280,7 @@
             "channel_name": "T TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/T_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/T_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8288,7 +8288,7 @@
             "channel_name": "Nation Khabar",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nation_Khabar_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nation_Khabar_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8304,7 +8304,7 @@
             "channel_name": "Prime Bharat News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Prime_Bharat_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Prime_Bharat_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8312,7 +8312,7 @@
             "channel_name": "Prajatantra TV Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Prajatantra_TV_Bharat_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Prajatantra_TV_Bharat_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8320,7 +8320,7 @@
             "channel_name": "Today India News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_India_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Today_India_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8328,7 +8328,7 @@
             "channel_name": "R Hindustan TV News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rhindustan_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Rhindustan_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8336,7 +8336,7 @@
             "channel_name": "Apex News India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Apex_News_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Apex_News_India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8344,7 +8344,7 @@
             "channel_name": "Chanakya News Jharkhand",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsjharkhand/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsjharkhand/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8360,7 +8360,7 @@
             "channel_name": "Bhakti Dhara",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/bhaktidhara/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/bhaktidhara/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8368,7 +8368,7 @@
             "channel_name": "STV24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/STV24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/STV24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8376,7 +8376,7 @@
             "channel_name": "BHP News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BHP_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BHP_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8384,7 +8384,7 @@
             "channel_name": "News Nation 81",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Nation_81_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Nation_81_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8400,7 +8400,7 @@
             "channel_name": "Chanakya News UPUK",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindiaupuk/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/chanakyanewsindiaupuk/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8408,7 +8408,7 @@
             "channel_name": "The Unmute",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/unmute/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8416,7 +8416,7 @@
             "channel_name": "ATN Samachar",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ATN_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ATN_Samachar_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8424,7 +8424,7 @@
             "channel_name": "Sanatan Sandesh TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sanatan_Sandesh_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Sanatan_Sandesh_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8432,7 +8432,7 @@
             "channel_name": "Nation World News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nation_Star_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Nation_Star_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8440,7 +8440,7 @@
             "channel_name": "Voice TV Urdu",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/voicetvurdu/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/voicetvurdu/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8448,7 +8448,7 @@
             "channel_name": "Samrat News TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Samrat_News_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Samrat_News_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8456,7 +8456,7 @@
             "channel_name": "Soochna India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/soochnaindia/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/soochnaindia/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8472,7 +8472,7 @@
             "channel_name": "VACC 24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VACC24News/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/VACC24News/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8480,7 +8480,7 @@
             "channel_name": "Mahua Khabar",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mahuakhabar/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8488,7 +8488,7 @@
             "channel_name": "NBC24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NBC24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NBC24_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8504,7 +8504,7 @@
             "channel_name": "NBS Live TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NBS_Live_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NBS_Live_TV_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8512,7 +8512,7 @@
             "channel_name": "News Plus 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Plus_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/News_Plus_24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8536,7 +8536,7 @@
             "channel_name": "Zillar Barta",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/zillarbarta/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8544,7 +8544,7 @@
             "channel_name": "Gj Desi News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Gj_Desi_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Gj_Desi_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8568,7 +8568,7 @@
             "channel_name": "MNS NEWS",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mnsnewstv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mnsnewstv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8584,7 +8584,7 @@
             "channel_name": "Aagaaz Times",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/aagaaztimes/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8592,7 +8592,7 @@
             "channel_name": "ZB Cartoon",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/zbcatun/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8608,7 +8608,7 @@
             "channel_name": "Mirror Media",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/mirrormedia/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8616,7 +8616,7 @@
             "channel_name": "Awaaz India TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/awaazindia/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/awaazindia/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8624,7 +8624,7 @@
             "channel_name": "Ten News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Ten_News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8632,7 +8632,7 @@
             "channel_name": "Popli Live",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Popli_Live_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Popli_Live_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8640,7 +8640,7 @@
             "channel_name": "NE Bharat24",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nebharat24/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nebharat24/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8664,7 +8664,7 @@
             "channel_name": "Janataa TV Kannada",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/janataanews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8680,7 +8680,7 @@
             "channel_name": "Newz Room Gujarat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Newz_Room_Gujarat_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Newz_Room_Gujarat_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8704,7 +8704,7 @@
             "channel_name": "Pradesh24 Gujarati",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Pradesh24_Gujarati_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Pradesh24_Gujarati_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8712,7 +8712,7 @@
             "channel_name": "Headlines Kolkata",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Headlines_Kolkata_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/Headlines_Kolkata_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8752,7 +8752,7 @@
             "channel_name": "BHP News Gujarati",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BHP_News_Gujarat_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BHP_News_Gujarat_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8760,7 +8760,7 @@
             "channel_name": "Metro TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/metrotv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8784,7 +8784,7 @@
             "channel_name": "Akhon kolkata",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ekhonkolkata/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ekhonkolkata/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8792,7 +8792,7 @@
             "channel_name": "Nation News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nationnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8800,7 +8800,7 @@
             "channel_name": "Raatdin Tripura",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/raatdintripura/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8816,7 +8816,7 @@
             "channel_name": "Karnataka News Beat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/newsbeatkarnataka/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/newsbeatkarnataka/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8824,7 +8824,7 @@
             "channel_name": "Nation Update",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationUpdate_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationUpdate_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8832,7 +8832,7 @@
             "channel_name": "Times of Maharashtra",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TimesofMaharashtra_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TimesofMaharashtra_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8840,7 +8840,7 @@
             "channel_name": "The Hind24 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TheHind24News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TheHind24News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8848,7 +8848,7 @@
             "channel_name": "National Today 24x7",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationalToday24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationalToday24x7_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8856,7 +8856,7 @@
             "channel_name": "NSC9 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/nsc9/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8864,7 +8864,7 @@
             "channel_name": "MP Today",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/MPToday_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/MPToday_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8872,7 +8872,7 @@
             "channel_name": "G94 News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/G94News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/G94News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8904,7 +8904,7 @@
             "channel_name": "The Voice TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/thevoicetv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/thevoicetv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8912,7 +8912,7 @@
             "channel_name": "Kutadri TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/kutadritv/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/kutadritv/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8920,7 +8920,7 @@
             "channel_name": "4 SiDES TV",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/4sites/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8936,7 +8936,7 @@
             "channel_name": "UIPM Pentathlon World Cup",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/UIPMPentathlonWC_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8944,7 +8944,7 @@
             "channel_name": "ITN National",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ITNNational_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/ITNNational_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8952,7 +8952,7 @@
             "channel_name": "FIA TCR World Tour",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/FIATCRWorldTour_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/FIATCRWorldTour_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8968,7 +8968,7 @@
             "channel_name": "Yug Abhiyan Times",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/YugAbhiyanTimes_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/YugAbhiyanTimes_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8984,7 +8984,7 @@
             "channel_name": "BBC News Gujarati",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Gujarati_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Gujarati_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -8992,7 +8992,7 @@
             "channel_name": "BBC News Marathi",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/BBC_Marathi_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9000,7 +9000,7 @@
             "channel_name": "Lokmat Bharat",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/lokmatbharat/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/lokmatbharat/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9008,7 +9008,7 @@
             "channel_name": "Knock News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/KnockNews_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/KnockNews_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9032,7 +9032,7 @@
             "channel_name": "KBP Times",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/KBPTimes_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/KBPTimes_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9040,7 +9040,7 @@
             "channel_name": "9 Plus News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/9plusnews/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/9plusnews/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9048,7 +9048,7 @@
             "channel_name": "TV30 India",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TV30India_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/TV30India_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9064,7 +9064,7 @@
             "channel_name": "NATION TV BHARAT",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationTVBharat/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/NationTVBharat/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9072,7 +9072,7 @@
             "channel_name": "Suddigara",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/suddigara/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/suddigara/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9080,7 +9080,7 @@
             "channel_name": "A1News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/A1News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/A1News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9104,7 +9104,7 @@
             "channel_name": "Growth Now News",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/growthnow/HLSPartner/index.m3u8?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/growthnow/HLSPartner/index.m3u8?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
@@ -9120,7 +9120,7 @@
             "channel_name": "Khabhar Bharat 360",
             "status": "failed",
             "http_code": 451,
-            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/A1News_BTS/WDVLive/index.mpd?__hdnea__=st=1797900533~exp=1797922133~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=084bdc18103e5b0a3324658f81d357369665e3311517f577fd72e15fee0be389",
+            "final_url": "https://jiotvpllive.cdn.jio.com/bpk-tv/A1News_BTS/WDVLive/index.mpd?__hdnea__=st=1797907976~exp=1797929576~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=5d59c42364c57bf4cf9b37fa2ebe03ac483d621ab9407d8e90b2ee18b8abca6f",
             "error": "Forbidden"
         },
         {
