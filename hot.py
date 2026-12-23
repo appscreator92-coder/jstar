@@ -53,7 +53,7 @@ def main() -> int:
     hotstar_channels = [
         channel for channel in data
         if isinstance(channel, dict)
-        and str(channel.get("group", "")).strip().lower() == "hotstar"
+        and str(channel.get("group", "")).strip().lower() == "BBLIVE"
     ]
 
     if not hotstar_channels:
