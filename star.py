@@ -1,242 +1,180 @@
-
-import sys
-import json
-import re
 import requests
+import re
+import json
+import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-# ==========================================
-# CONFIGURATION
-# ==========================================
+# ================= CONFIGURATION =================
 
-API_URL = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/geostb.m3u"
+SOURCE_URL = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/geostb.m3u"
+OUTPUT_FILE = "geo.json"
 
 MAX_WORKERS = 20
 TIMEOUT = 20
 
-DEFAULT_USER_AGENT = (
-    "JioTVPlus/2.8.4_2076/PlugX(PlugX;JioSTB) "
-    "JioTvPlus-AndroidTv"
-)
-
 IST = ZoneInfo("Asia/Kolkata")
 
+HEADERS = {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "*/*"
+}
 
-# ==========================================
-# LOGGING
-# ==========================================
+# =================================================
+
 
 def log(message):
-    print(message, file=sys.stderr, flush=True)
+    print(message, file=sys.stderr)
 
-
-# ==========================================
-# PARSE M3U ATTRIBUTES
-# ==========================================
 
 def parse_attributes(line):
-
-    attributes = {}
-
-    pattern = r'([\w-]+)="([^"]*)"'
-
-    for match in re.finditer(pattern, line):
-        attributes[match.group(1)] = match.group(2)
-
-    return attributes
+    return dict(
+        re.findall(r'([\w-]+)="([^"]*)"', line)
+    )
 
 
-# ==========================================
-# PARSE M3U PLAYLIST
-# ==========================================
+def extract_hdnea(cookie):
+    """
+    Extract the complete __hdnea__ token from a cookie string.
+    """
+    if not cookie:
+        return ""
+
+    match = re.search(r'__hdnea__=[^;\s"\']+', cookie)
+
+    if match:
+        return match.group(0)
+
+    return ""
+
+
+def build_final_url(stream_url, cookie):
+    """
+    Append the channel's own HDNEA token to its MPD URL.
+    """
+    if not stream_url:
+        return ""
+
+    if "__hdnea__=" in stream_url:
+        return stream_url
+
+    token = extract_hdnea(cookie)
+
+    if not token:
+        return stream_url
+
+    separator = "&" if "?" in stream_url else "?"
+
+    return stream_url + separator + token
+
 
 def parse_m3u(content):
-
     channels = []
+
     current = None
 
     for raw_line in content.splitlines():
-
         line = raw_line.strip()
 
         if not line:
             continue
 
-        # New channel
         if line.startswith("#EXTINF:"):
-
-            if current and current.get("url"):
+            if current and current.get("stream_url"):
                 channels.append(current)
 
             attributes = parse_attributes(line)
 
+            channel_name = (
+                attributes.get("tvg-name")
+                or line.split(",", 1)[-1].strip()
+            )
+
             current = {
                 "channel_id": attributes.get("tvg-id", ""),
-                "channel_name": (
-                    attributes.get("tvg-name")
-                    or line.split(",", 1)[-1].strip()
-                ),
-                "url": "",
-                "user_agent": DEFAULT_USER_AGENT,
+                "channel_name": channel_name,
+                "stream_url": "",
+                "user_agent": "",
                 "cookie": ""
             }
 
-            continue
+        elif current and line.startswith(
+            "#KODIPROP:inputstream.adaptive.stream_headers="
+        ):
+            value = line.split("=", 1)[1]
 
-        if current is None:
-            continue
+            for header in value.split("&"):
+                if "=" not in header:
+                    continue
 
-        # ======================================
-        # KODIPROP HEADERS
-        # ======================================
+                key, val = header.split("=", 1)
 
-        if line.startswith("#KODIPROP:"):
+                key = key.strip().lower()
+                val = val.strip()
 
-            prop = line[len("#KODIPROP:"):]
+                if key == "user-agent":
+                    current["user_agent"] = val
 
-            if "=" not in prop:
-                continue
+                elif key == "cookie":
+                    current["cookie"] = val
 
-            key, value = prop.split("=", 1)
+        elif current and line.startswith("#EXTVLCOPT:http-user-agent="):
+            current["user_agent"] = line.split("=", 1)[1].strip()
 
-            if key.endswith("stream_headers"):
+        elif current and line.startswith("#EXTVLCOPT:http-cookie="):
+            current["cookie"] = line.split("=", 1)[1].strip()
 
-                for header in value.split("&"):
-
-                    if "=" not in header:
-                        continue
-
-                    h_name, h_value = header.split("=", 1)
-
-                    if h_name.strip().lower() == "user-agent":
-                        current["user_agent"] = h_value.strip()
-
-                    elif h_name.strip().lower() == "cookie":
-                        current["cookie"] = h_value.strip()
-
-            continue
-
-        # ======================================
-        # VLC OPTIONS
-        # ======================================
-
-        if line.startswith("#EXTVLCOPT:"):
-
-            option = line[len("#EXTVLCOPT:"):]
-
-            if "=" in option:
-
-                key, value = option.split("=", 1)
-
-                if key.strip() == "http-user-agent":
-                    current["user_agent"] = value.strip()
-
-                elif key.strip() == "http-cookie":
-                    current["cookie"] = value.strip()
-
-            continue
-
-        # ======================================
-        # EXTHTTP COOKIE
-        # ======================================
-
-        if line.startswith("#EXTHTTP:"):
-
+        elif current and line.startswith("#EXTHTTP:"):
             try:
+                http_data = json.loads(line.split(":", 1)[1])
 
-                data = json.loads(line[len("#EXTHTTP:"):])
+                if http_data.get("cookie"):
+                    current["cookie"] = http_data["cookie"]
 
-                if data.get("cookie"):
-                    current["cookie"] = data["cookie"]
-
-            except Exception:
+            except (json.JSONDecodeError, TypeError):
                 pass
 
-            continue
+        elif current and not line.startswith("#"):
+            current["stream_url"] = line
 
-        # Ignore other directives
-        if line.startswith("#"):
-            continue
-
-        # Stream URL
-        if line.startswith(("http://", "https://")):
-            current["url"] = line
-
-    # Append final channel
-    if current and current.get("url"):
+    if current and current.get("stream_url"):
         channels.append(current)
 
     return channels
 
 
-# ==========================================
-# FETCH M3U
-# ==========================================
-
-def fetch_channels():
-
-    log("Fetching Geo STB M3U playlist...")
-
-    response = requests.get(
-        API_URL,
-        headers={
-            "User-Agent": DEFAULT_USER_AGENT,
-            "Accept": "*/*"
-        },
-        timeout=40
-    )
-
-    response.raise_for_status()
-
-    channels = parse_m3u(response.text)
-
-    log(f"Channels found: {len(channels)}")
-
-    return channels
-
-
-# ==========================================
-# CHECK INDIVIDUAL CHANNEL
-# ==========================================
-
 def check_channel(channel):
+    stream_url = channel.get("stream_url", "")
+    cookie = channel.get("cookie", "")
+    user_agent = channel.get("user_agent", "")
 
-    channel_id = str(channel.get("channel_id", ""))
-    channel_name = channel.get("channel_name", "Unknown")
-    stream_url = channel.get("url", "")
-
-    user_agent = (
-        channel.get("user_agent")
-        or DEFAULT_USER_AGENT
-    )
+    # Always construct final_url using this channel's own token.
+    final_url = build_final_url(stream_url, cookie)
 
     result = {
-        "channel_id": channel_id,
-        "channel_name": channel_name,
+        "channel_id": channel.get("channel_id", ""),
+        "channel_name": channel.get("channel_name", ""),
         "status": "failed",
-        "http_code": 0,
-        "final_url": stream_url
+        "http_code": None,
+        "final_url": final_url
     }
 
     if not stream_url:
-
         result["error"] = "Missing stream URL"
         return result
 
     headers = {
-        "User-Agent": user_agent,
+        "User-Agent": user_agent or HEADERS["User-Agent"],
         "Accept": "*/*",
         "Connection": "keep-alive",
         "Range": "bytes=0-0"
     }
 
-    if channel.get("cookie"):
-        headers["Cookie"] = channel["cookie"]
+    if cookie:
+        headers["Cookie"] = cookie
 
     try:
-
         response = requests.get(
             stream_url,
             headers=headers,
@@ -248,184 +186,112 @@ def check_channel(channel):
         result["http_code"] = response.status_code
 
         if 200 <= response.status_code < 300:
-
             result["status"] = "success"
-
-            # Successful: use redirected final URL
-            result["final_url"] = response.url
-
         else:
-
-            result["status"] = "failed"
-
-            # Failed: preserve original MPD URL and token
-            result["final_url"] = stream_url
-
-            result["error"] = (
-                response.reason or "HTTP Error"
-            )
+            result["error"] = f"HTTP {response.status_code}"
 
         response.close()
 
-    except requests.exceptions.Timeout:
+    except requests.exceptions.RequestException as error:
+        result["error"] = str(error)
 
-        result["final_url"] = stream_url
-        result["error"] = "Request Timeout"
-
-    except requests.exceptions.ConnectionError:
-
-        result["final_url"] = stream_url
-        result["error"] = "Connection Error"
-
-    except requests.exceptions.RequestException as e:
-
-        result["final_url"] = stream_url
-        result["error"] = str(e)
-
-    except Exception as e:
-
-        result["final_url"] = stream_url
-        result["error"] = str(e)
+    # Keep the original MPD URL with its own HDNEA token.
+    # Do not replace it with response.url.
+    result["final_url"] = final_url
 
     return result
 
 
-# ==========================================
-# MAIN PROCESS
-# ==========================================
-
 def main():
+    log("Downloading Geo M3U playlist...")
 
-    channels = fetch_channels()
+    try:
+        response = requests.get(
+            SOURCE_URL,
+            headers=HEADERS,
+            timeout=TIMEOUT
+        )
+        response.raise_for_status()
 
-    total = len(channels)
+    except requests.exceptions.RequestException as error:
+        log(f"Playlist download failed: {error}")
+        return
+
+    channels = parse_m3u(response.text)
+
+    total_channels = len(channels)
+
+    log(f"Total channels found: {total_channels}")
+    log("Checking channel URLs...")
 
     successful_results = []
     failed_results = []
 
-    log("Starting Geo STB channel verification...")
+    results = [None] * total_channels
 
-    # Preserve original playlist ordering
-    results = [None] * total
-
-    with ThreadPoolExecutor(
-        max_workers=MAX_WORKERS
-    ) as executor:
-
-        futures = {
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+        future_to_index = {
             executor.submit(check_channel, channel): index
             for index, channel in enumerate(channels)
         }
 
         completed = 0
 
-        for future in as_completed(futures):
-
-            index = futures[future]
+        for future in as_completed(future_to_index):
+            index = future_to_index[future]
 
             try:
+                results[index] = future.result()
 
-                result = future.result()
-
-            except Exception as e:
-
+            except Exception as error:
                 channel = channels[index]
 
-                result = {
+                results[index] = {
                     "channel_id": channel.get("channel_id", ""),
                     "channel_name": channel.get("channel_name", ""),
                     "status": "failed",
-                    "http_code": 0,
-                    "final_url": channel.get("url", ""),
-                    "error": str(e)
+                    "http_code": None,
+                    "final_url": build_final_url(
+                        channel.get("stream_url", ""),
+                        channel.get("cookie", "")
+                    ),
+                    "error": str(error)
                 }
-
-            results[index] = result
 
             completed += 1
 
-            log(
-                f"[{completed}/{total}] "
-                f"{result['status'].upper()} - "
-                f"{result['channel_name']} "
-                f"({result['http_code']})"
-            )
-
-    # ======================================
-    # SEPARATE SUCCESS AND FAILED RESULTS
-    # ======================================
+            if completed % 25 == 0 or completed == total_channels:
+                log(f"Checked {completed}/{total_channels}")
 
     for result in results:
-
         if result["status"] == "success":
-
             successful_results.append(result)
-
         else:
-
             failed_results.append(result)
 
-    # ======================================
-    # GENERATE REPORT
-    # ======================================
-
-    report = {
-
-        "source_url": API_URL,
-
-        "total_channels": total,
-
+    output = {
+        "source_url": SOURCE_URL,
+        "total_channels": total_channels,
         "successful_channels": len(successful_results),
-
         "failed_channels": len(failed_results),
-
-        # Indian Standard Time
-        "timestamp": datetime.now(
-            IST
-        ).strftime("%Y-%m-%d %H:%M:%S"),
-
+        "timestamp": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"),
         "successful_results": successful_results,
-
         "failed_results": failed_results
     }
 
-    # ======================================
-    # OUTPUT PURE JSON
-    # ======================================
+    with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
+        json.dump(output, file, indent=2, ensure_ascii=False)
 
-    json.dump(
-        report,
-        sys.stdout,
-        indent=4,
-        ensure_ascii=False
-    )
-
-    sys.stdout.write("\n")
-    sys.stdout.flush()
-
-    # ======================================
-    # SUMMARY
-    # ======================================
-
-    log("----------------------------------")
-    log(f"Total: {total}")
+    log("--------------------------------")
+    log(f"Total channels: {total_channels}")
     log(f"Successful: {len(successful_results)}")
     log(f"Failed: {len(failed_results)}")
-    log(f"Timestamp IST: {report['timestamp']}")
-    log("Geo STB JSON report generated successfully.")
+    log(f"Output saved: {OUTPUT_FILE}")
+    log("--------------------------------")
 
+    # Also print JSON to stdout if used in GitHub Actions.
+    print(json.dumps(output, indent=2, ensure_ascii=False))
 
-# ==========================================
-# ENTRY POINT
-# ==========================================
 
 if __name__ == "__main__":
-
-    try:
-
-        main()
-
-    except Exception as e:
-
-        log(f"FATAL ERROR: {e}")
-        sys.exit(1)
+    main()
