@@ -4,6 +4,7 @@ import json
 import re
 import requests
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # ==========================================
@@ -20,8 +21,12 @@ DEFAULT_USER_AGENT = (
     "JioTvPlus-AndroidTv"
 )
 
+IST = ZoneInfo("Asia/Kolkata")
+
 # ==========================================
 # LOGGING
+# Progress goes to stderr.
+# stdout contains JSON only.
 # ==========================================
 
 def log(message):
@@ -29,7 +34,7 @@ def log(message):
 
 
 # ==========================================
-# PARSE EXTINF ATTRIBUTES
+# PARSE M3U ATTRIBUTES
 # ==========================================
 
 def parse_attributes(line):
@@ -74,12 +79,7 @@ def parse_m3u(content):
                     attributes.get("tvg-name")
                     or line.split(",", 1)[-1].strip()
                 ),
-                "logo": attributes.get("tvg-logo", ""),
-                "group": attributes.get("group-title", ""),
                 "url": "",
-                "manifest_type": "",
-                "license_type": "",
-                "license_keys": [],
                 "user_agent": DEFAULT_USER_AGENT,
                 "cookie": ""
             }
@@ -90,7 +90,7 @@ def parse_m3u(content):
             continue
 
         # ======================================
-        # KODIPROP
+        # KODIPROP HEADERS
         # ======================================
 
         if line.startswith("#KODIPROP:"):
@@ -102,46 +102,20 @@ def parse_m3u(content):
 
             key, value = prop.split("=", 1)
 
-            key = key.strip()
-            value = value.strip()
-
-            if key.endswith("manifest_type"):
-                current["manifest_type"] = value
-
-            elif key.endswith("license_type"):
-                current["license_type"] = value
-
-            elif key.endswith("license_key"):
-
-                # Multiple ClearKey pairs
-                for pair in value.split(","):
-
-                    if ":" not in pair:
-                        continue
-
-                    key_id, key_value = pair.split(":", 1)
-
-                    current["license_keys"].append({
-                        "key_id": key_id.strip(),
-                        "key": key_value.strip()
-                    })
-
-            elif key.endswith("stream_headers"):
+            if key.endswith("stream_headers"):
 
                 for header in value.split("&"):
 
                     if "=" not in header:
                         continue
 
-                    header_name, header_value = header.split("=", 1)
+                    h_name, h_value = header.split("=", 1)
 
-                    header_name = header_name.strip().lower()
+                    if h_name.strip().lower() == "user-agent":
+                        current["user_agent"] = h_value.strip()
 
-                    if header_name == "user-agent":
-                        current["user_agent"] = header_value.strip()
-
-                    elif header_name == "cookie":
-                        current["cookie"] = header_value.strip()
+                    elif h_name.strip().lower() == "cookie":
+                        current["cookie"] = h_value.strip()
 
             continue
 
@@ -172,12 +146,13 @@ def parse_m3u(content):
         if line.startswith("#EXTHTTP:"):
 
             try:
+
                 data = json.loads(line[len("#EXTHTTP:"):])
 
                 if data.get("cookie"):
                     current["cookie"] = data["cookie"]
 
-            except (json.JSONDecodeError, AttributeError):
+            except Exception:
                 pass
 
             continue
@@ -198,7 +173,7 @@ def parse_m3u(content):
 
 
 # ==========================================
-# FETCH M3U
+# FETCH M3U PLAYLIST
 # ==========================================
 
 def fetch_channels():
@@ -220,7 +195,7 @@ def fetch_channels():
 
     channels = parse_m3u(response.text)
 
-    log(f"Total channels found: {len(channels)}")
+    log(f"Channels found: {len(channels)}")
 
     return channels
 
@@ -231,9 +206,9 @@ def fetch_channels():
 
 def check_channel(channel):
 
-    channel_id = channel["channel_id"]
-    channel_name = channel["channel_name"]
-    stream_url = channel["url"]
+    channel_id = str(channel.get("channel_id", ""))
+    channel_name = channel.get("channel_name", "Unknown")
+    stream_url = channel.get("url", "")
 
     user_agent = (
         channel.get("user_agent")
@@ -243,19 +218,13 @@ def check_channel(channel):
     result = {
         "channel_id": channel_id,
         "channel_name": channel_name,
-        "group": channel.get("group", ""),
-        "logo": channel.get("logo", ""),
-        "manifest_type": channel.get("manifest_type", ""),
-        "license_type": channel.get("license_type", ""),
-        "license_keys": channel.get("license_keys", []),
-        "user_agent": user_agent,
-        "cookie": channel.get("cookie", ""),
         "status": "failed",
         "http_code": 0,
         "final_url": stream_url
     }
 
     if not stream_url:
+
         result["error"] = "Missing stream URL"
         return result
 
@@ -283,9 +252,11 @@ def check_channel(channel):
         result["final_url"] = response.url
 
         if 200 <= response.status_code < 300:
+
             result["status"] = "success"
 
         else:
+
             result["error"] = (
                 response.reason or "HTTP Error"
             )
@@ -326,6 +297,7 @@ def main():
 
     log("Starting Geo STB channel verification...")
 
+    # Preserve original playlist ordering
     results = [None] * total
 
     with ThreadPoolExecutor(
@@ -344,6 +316,7 @@ def main():
             index = futures[future]
 
             try:
+
                 result = future.result()
 
             except Exception as e:
@@ -377,9 +350,11 @@ def main():
     for result in results:
 
         if result["status"] == "success":
+
             successful_results.append(result)
 
         else:
+
             failed_results.append(result)
 
     # ======================================
@@ -396,16 +371,19 @@ def main():
 
         "failed_channels": len(failed_results),
 
-        "timestamp": datetime.now().strftime(
-            "%Y-%m-%d %H:%M:%S"
-        ),
+        # Indian Standard Time
+        "timestamp": datetime.now(
+            IST
+        ).strftime("%Y-%m-%d %H:%M:%S"),
 
         "successful_results": successful_results,
 
         "failed_results": failed_results
     }
 
-    # JSON only to stdout
+    # ======================================
+    # OUTPUT PURE JSON
+    # ======================================
 
     json.dump(
         report,
@@ -417,10 +395,15 @@ def main():
     sys.stdout.write("\n")
     sys.stdout.flush()
 
+    # ======================================
+    # SUMMARY
+    # ======================================
+
     log("----------------------------------")
     log(f"Total: {total}")
     log(f"Successful: {len(successful_results)}")
     log(f"Failed: {len(failed_results)}")
+    log(f"Timestamp (IST): {report['timestamp']}")
     log("Geo STB JSON report generated successfully.")
 
 
@@ -431,6 +414,7 @@ def main():
 if __name__ == "__main__":
 
     try:
+
         main()
 
     except Exception as e:
