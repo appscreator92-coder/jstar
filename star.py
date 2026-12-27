@@ -23,10 +23,9 @@ DEFAULT_USER_AGENT = (
 
 IST = ZoneInfo("Asia/Kolkata")
 
+
 # ==========================================
 # LOGGING
-# Progress goes to stderr.
-# stdout contains JSON only.
 # ==========================================
 
 def log(message):
@@ -157,7 +156,7 @@ def parse_m3u(content):
 
             continue
 
-        # Ignore other M3U directives
+        # Ignore other directives
         if line.startswith("#"):
             continue
 
@@ -173,21 +172,19 @@ def parse_m3u(content):
 
 
 # ==========================================
-# FETCH M3U PLAYLIST
+# FETCH M3U
 # ==========================================
 
 def fetch_channels():
 
     log("Fetching Geo STB M3U playlist...")
 
-    headers = {
-        "User-Agent": DEFAULT_USER_AGENT,
-        "Accept": "*/*"
-    }
-
     response = requests.get(
         API_URL,
-        headers=headers,
+        headers={
+            "User-Agent": DEFAULT_USER_AGENT,
+            "Accept": "*/*"
+        },
         timeout=40
     )
 
@@ -249,13 +246,20 @@ def check_channel(channel):
         )
 
         result["http_code"] = response.status_code
-        result["final_url"] = response.url
 
         if 200 <= response.status_code < 300:
 
             result["status"] = "success"
 
+            # Successful: use redirected final URL
+            result["final_url"] = response.url
+
         else:
+
+            result["status"] = "failed"
+
+            # Failed: preserve original MPD URL and token
+            result["final_url"] = stream_url
 
             result["error"] = (
                 response.reason or "HTTP Error"
@@ -265,18 +269,22 @@ def check_channel(channel):
 
     except requests.exceptions.Timeout:
 
+        result["final_url"] = stream_url
         result["error"] = "Request Timeout"
 
     except requests.exceptions.ConnectionError:
 
+        result["final_url"] = stream_url
         result["error"] = "Connection Error"
 
     except requests.exceptions.RequestException as e:
 
+        result["final_url"] = stream_url
         result["error"] = str(e)
 
     except Exception as e:
 
+        result["final_url"] = stream_url
         result["error"] = str(e)
 
     return result
@@ -403,7 +411,7 @@ def main():
     log(f"Total: {total}")
     log(f"Successful: {len(successful_results)}")
     log(f"Failed: {len(failed_results)}")
-    log(f"Timestamp (IST): {report['timestamp']}")
+    log(f"Timestamp IST: {report['timestamp']}")
     log("Geo STB JSON report generated successfully.")
 
 
