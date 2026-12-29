@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
-URL = "https://stream4liv.netlify.app/api/channels"
+URL = "https://raw.githubusercontent.com/qwerty180506/json/refs/heads/main/geohoster.m3u"
 OUTPUT_FILE = "hot.json"
 
 
